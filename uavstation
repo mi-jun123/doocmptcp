@@ -1,0 +1,357 @@
+#!/bin/bash
+
+# 基础日志目录
+BASE_LOG_DIR="mptcpdoc"
+# 获取当前日期
+DATE=$(date +%Y%m%d)
+# 计算当天已有的实验次数
+EXISTING_COUNT=$(ls -d ${BASE_LOG_DIR}/${DATE}_* 2>/dev/null | wc -l)
+NEXT_NUM=$((EXISTING_COUNT + 1))
+# 创建本次实验的子目录
+LOG_DIR="${BASE_LOG_DIR}/${DATE}_${NEXT_NUM}"
+mkdir -p "$LOG_DIR"
+
+# 目标IP地址
+TARGET_IP="49.235.168.27"
+
+# 路由配置（原静态路由）
+ROUTE_IP="192.168.50.201"
+ROUTE_GATEWAY="192.168.1.201"
+ROUTE_INTERFACE="eth1"
+
+# 默认路由配置
+DEFAULT_GATEWAY="192.168.1.201"
+DEFAULT_INTERFACE="eth1"
+DEFAULT_METRIC="50"
+
+# 计数器初始化
+COUNTER=1
+
+# 清理函数，用于捕获退出信号
+cleanup() {
+    echo "$(date +'%Y-%m-%d %H:%M:%S') - 正在停止监控程序..."
+    
+    # 删除添加的静态路由
+    echo "$(date +'%Y-%m-%d %H:%M:%S') - 清理静态路由配置..."
+    ip route del $ROUTE_IP via $ROUTE_GATEWAY dev $ROUTE_INTERFACE 2>/dev/null && \
+        echo "$(date +'%Y-%m-%d %H:%M:%S') - 已删除静态路由: $ROUTE_IP via $ROUTE_GATEWAY dev $ROUTE_INTERFACE"
+    
+    # 删除添加的默认路由
+    echo "$(date +'%Y-%m-%d %H:%M:%S') - 清理默认路由配置..."
+    ip route del default via $DEFAULT_GATEWAY dev $DEFAULT_INTERFACE metric $DEFAULT_METRIC 2>/dev/null && \
+        echo "$(date +'%Y-%m-%d %H:%M:%S') - 已删除默认路由: default via $DEFAULT_GATEWAY dev $DEFAULT_INTERFACE metric $DEFAULT_METRIC"
+    
+    # 停止所有测试进程
+    pkill -f "mptcpize run iperf3"
+    pkill -f "iperf3 -c $TARGET_IP"
+    pkill -f "ping $TARGET_IP"
+    
+    echo "$(date +'%Y-%m-%d %H:%M:%S') - 程序已停止"
+    exit 0
+}
+
+# 捕获退出信号
+trap cleanup SIGINT SIGTERM
+
+# 函数：设置路由
+setup_route() {
+    echo "$(date +'%Y-%m-%d %H:%M:%S') - 正在设置路由..."
+    
+    # 检查并添加静态路由
+    if ip route show | grep -q "$ROUTE_IP via $ROUTE_GATEWAY dev $ROUTE_INTERFACE"; then
+        echo "$(date +'%Y-%m-%d %H:%M:%S') - 静态路由已存在，跳过添加"
+    else
+        if ip route add $ROUTE_IP via $ROUTE_GATEWAY dev $ROUTE_INTERFACE; then
+            echo "$(date +'%Y-%m-%d %H:%M:%S') - 静态路由添加成功: $ROUTE_IP via $ROUTE_GATEWAY dev $ROUTE_INTERFACE"
+        else
+            echo "$(date +'%Y-%m-%d %H:%M:%S') - 静态路由添加失败，请检查权限和网络配置"
+            return 1
+        fi
+    fi
+    
+    # 在添加默认路由的代码前插入
+echo "DEBUG: 即将执行 -> ip route add default via $DEFAULT_GATEWAY dev $DEFAULT_INTERFACE metric $DEFAULT_METRIC"
+# 检查并添加默认路由
+    if ip route show | grep -q "default via $DEFAULT_GATEWAY dev $DEFAULT_INTERFACE metric $DEFAULT_METRIC"; then
+        echo "$(date +'%Y-%m-%d %H:%M:%S') - 默认路由已存在，跳过添加"
+    else
+        if ip route add default via $DEFAULT_GATEWAY dev $DEFAULT_INTERFACE metric 50; then
+            echo "$(date +'%Y-%m-%d %H:%M:%S') - 默认路由添加成功: default via $DEFAULT_GATEWAY dev $DEFAULT_INTERFACE metric $DEFAULT_METRIC"
+        else
+            echo "$(date +'%Y-%m-%d %H:%M:%S') - 默认路由添加失败，请检查权限和网络配置"
+            return 1
+        fi
+    fi
+    
+    return 0
+}
+
+# 函数：显示当前路由
+show_route() {
+    echo "当前路由表配置:"
+    ip route show | grep -E "$ROUTE_IP|default|$ROUTE_INTERFACE"
+    echo ""
+}
+
+# 显示程序信息
+echo "=========================================="
+echo "网络监控程序启动"
+echo "目标IP: $TARGET_IP"
+echo "静态路由配置: $ROUTE_IP via $ROUTE_GATEWAY dev $ROUTE_INTERFACE"
+echo "默认路由配置: default via $DEFAULT_GATEWAY dev $DEFAULT_INTERFACE metric $DEFAULT_METRIC"
+echo "开始时间: $(date +'%Y-%m-%d %H:%M:%S')"
+echo "日志目录: $LOG_DIR"
+echo "=========================================="
+echo ""
+
+# 设置路由
+if ! setup_route; then
+    echo "$(date +'%Y-%m-%d %H:%M:%S') - 路由设置失败，程序退出"
+    exit 1
+fi
+
+# 显示当前路由
+show_route
+
+# 创建日志文件路径（均放在本次实验子目录下）
+IPERF_LOG="$LOG_DIR/iperf3_mptcp.log"
+IPERF_ETH1_LOG="$LOG_DIR/iperf3_eth1.log"
+IPERF_WWAN0_LOG="$LOG_DIR/iperf3_wwan0.log"
+PING_ETH1_LOG="$LOG_DIR/ping_eth1.log"
+PING_WWAN0_LOG="$LOG_DIR/ping_wwan0.log"
+
+# 写入日志文件头
+echo "========== iperf3 MPTCP 测试日志 ==========" > $IPERF_LOG
+echo "实验序号: ${DATE}_${NEXT_NUM}" >> $IPERF_LOG
+echo "开始时间: $(date +'%Y-%m-%d %H:%M:%S')" >> $IPERF_LOG
+echo "目标: $TARGET_IP:5201" >> $IPERF_LOG
+echo "协议: MPTCP" >> $IPERF_LOG
+echo "静态路由: $ROUTE_IP via $ROUTE_GATEWAY dev $ROUTE_INTERFACE" >> $IPERF_LOG
+echo "默认路由: default via $DEFAULT_GATEWAY dev $DEFAULT_INTERFACE metric $DEFAULT_METRIC" >> $IPERF_LOG
+echo "==========================================" >> $IPERF_LOG
+echo "" >> $IPERF_LOG
+
+echo "========== iperf3 eth1接口测试日志 ==========" > $IPERF_ETH1_LOG
+echo "实验序号: ${DATE}_${NEXT_NUM}" >> $IPERF_ETH1_LOG
+echo "开始时间: $(date +'%Y-%m-%d %H:%M:%S')" >> $IPERF_ETH1_LOG
+echo "目标: $TARGET_IP:5201" >> $IPERF_ETH1_LOG
+echo "接口: eth1 (单接口)" >> $IPERF_ETH1_LOG
+echo "路由网关: $ROUTE_GATEWAY" >> $IPERF_ETH1_LOG
+echo "============================================" >> $IPERF_ETH1_LOG
+echo "" >> $IPERF_ETH1_LOG
+
+echo "========== iperf3 wwan0接口测试日志 ==========" > $IPERF_WWAN0_LOG
+echo "实验序号: ${DATE}_${NEXT_NUM}" >> $IPERF_WWAN0_LOG
+echo "开始时间: $(date +'%Y-%m-%d %H:%M:%S')" >> $IPERF_WWAN0_LOG
+echo "目标: $TARGET_IP:5201" >> $IPERF_WWAN0_LOG
+echo "接口: wwan0 (单接口)" >> $IPERF_WWAN0_LOG
+echo "=============================================" >> $IPERF_WWAN0_LOG
+echo "" >> $IPERF_WWAN0_LOG
+
+echo "========== eth1接口Ping测试日志 ==========" > $PING_ETH1_LOG
+echo "实验序号: ${DATE}_${NEXT_NUM}" >> $PING_ETH1_LOG
+echo "开始时间: $(date +'%Y-%m-%d %H:%M:%S')" >> $PING_ETH1_LOG
+echo "目标: $TARGET_IP" >> $PING_ETH1_LOG
+echo "接口: eth1" >> $PING_ETH1_LOG
+echo "路由网关: $ROUTE_GATEWAY" >> $PING_ETH1_LOG
+echo "==========================================" >> $PING_ETH1_LOG
+echo "" >> $PING_ETH1_LOG
+
+echo "========== wwan0接口Ping测试日志 ==========" > $PING_WWAN0_LOG
+echo "实验序号: ${DATE}_${NEXT_NUM}" >> $PING_WWAN0_LOG
+echo "开始时间: $(date +'%Y-%m-%d %H:%M:%S')" >> $PING_WWAN0_LOG
+echo "目标: $TARGET_IP" >> $PING_WWAN0_LOG
+echo "接口: wwan0" >> $PING_WWAN0_LOG
+echo "==========================================" >> $PING_WWAN0_LOG
+echo "" >> $PING_WWAN0_LOG
+
+# 以下函数（run_mptcp_iperf_test, run_eth1_iperf_test, run_wwan0_iperf_test, run_ping_test）和主循环
+# 与之前版本完全一致，仅日志文件路径已更新为上述变量，无需修改。
+# 为节省篇幅，此处省略，实际使用时请保留原函数定义及主循环代码。
+# 注意：函数中引用的 $IPERF_LOG 等变量已指向当前实验子目录下的文件，因此无需改动。
+
+# 函数：运行MPTCP iperf3测试
+run_mptcp_iperf_test() {
+    local test_num=$1
+    local timestamp=$(date +'%Y-%m-%d %H:%M:%S')
+    
+    echo "[$timestamp] 第${test_num}次测试 - iperf3 MPTCP (多路径TCP)" >> $IPERF_LOG
+    echo "------------------------------------------" >> $IPERF_LOG
+    
+    # 运行iperf3测试（持续10秒）
+    timeout 10 mptcpize run iperf3 -c $TARGET_IP -p 5201 >> $IPERF_LOG 2>&1
+    
+    echo "" >> $IPERF_LOG
+    echo "测试完成时间: $(date +'%Y-%m-%d %H:%M:%S')" >> $IPERF_LOG
+    echo "" >> $IPERF_LOG
+    echo "------------------------------------------" >> $IPERF_LOG
+    echo "" >> $IPERF_LOG
+}
+
+# 函数：运行eth1接口的iperf3测试
+run_eth1_iperf_test() {
+    local test_num=$1
+    local timestamp=$(date +'%Y-%m-%d %H:%M:%S')
+    
+    echo "[$timestamp] 第${test_num}次测试 - iperf3 eth1单接口" >> $IPERF_ETH1_LOG
+    echo "------------------------------------------" >> $IPERF_ETH1_LOG
+    
+    # 获取 eth1 IP 地址
+    ETH1_IP=192.168.1.205
+    if [ -z "$ETH1_IP" ]; then
+        echo "错误：无法获取 eth1 的 IP 地址，跳过测试" >> $IPERF_ETH1_LOG
+        echo "" >> $IPERF_ETH1_LOG
+        echo "测试完成时间: $(date +'%Y-%m-%d %H:%M:%S')" >> $IPERF_ETH1_LOG
+        echo "------------------------------------------" >> $IPERF_ETH1_LOG
+        return
+    fi
+    
+    # 运行iperf3测试（持续10秒）
+    timeout 10 iperf3 -c $TARGET_IP -p 5201 -B "$ETH1_IP" >> $IPERF_ETH1_LOG 2>&1
+    
+    echo "" >> $IPERF_ETH1_LOG
+    echo "测试完成时间: $(date +'%Y-%m-%d %H:%M:%S')" >> $IPERF_ETH1_LOG
+    echo "" >> $IPERF_ETH1_LOG
+    echo "------------------------------------------" >> $IPERF_ETH1_LOG
+    echo "" >> $IPERF_ETH1_LOG
+}
+# 函数：运行wwan0接口的iperf3测试
+run_wwan0_iperf_test() {
+    local test_num=$1
+    local timestamp=$(date +'%Y-%m-%d %H:%M:%S')
+    
+    echo "[$timestamp] 第${test_num}次测试 - iperf3 wwan0单接口" >> $IPERF_WWAN0_LOG
+    echo "------------------------------------------" >> $IPERF_WWAN0_LOG
+    
+    # 运行iperf3测试（持续10秒），绑定到wwan0接口
+    timeout 10 iperf3 -c $TARGET_IP -p 5201 -B $(ip -4 addr show wwan0 | grep -oP '(?<=inet\s)\d+(\.\d+){3}' | head -1) >> $IPERF_WWAN0_LOG 2>&1
+    
+    echo "" >> $IPERF_WWAN0_LOG
+    echo "测试完成时间: $(date +'%Y-%m-%d %H:%M:%S')" >> $IPERF_WWAN0_LOG
+    echo "" >> $IPERF_WWAN0_LOG
+    echo "------------------------------------------" >> $IPERF_WWAN0_LOG
+    echo "" >> $IPERF_WWAN0_LOG
+}
+
+# 函数：运行ping测试
+run_ping_test() {
+    local interface=$1
+    local log_file=$2
+    local test_num=$3
+    local timestamp=$(date +'%Y-%m-%d %H:%M:%S')
+    
+    echo "[$timestamp] 第${test_num}次测试 - 接口: $interface" >> $log_file
+    
+    # 运行ping测试（发送4个包）
+    ping -I $interface -c 4 $TARGET_IP >> $log_file 2>&1
+    
+    echo "" >> $log_file
+    echo "测试完成时间: $(date +'%Y-%m-%d %H:%M:%S')" >> $log_file
+    echo "" >> $log_file
+    echo "------------------------------------------" >> $log_file
+    echo "" >> $log_file
+}
+
+# 主监控循环
+echo "开始持续监控... (按Ctrl+C停止)"
+echo ""
+
+# 测试模式控制变量
+# 0: 运行MPTCP测试 + ping测试
+# 1: 运行eth1单接口测试 + ping测试  
+# 2: 运行wwan0单接口测试 + ping测试
+TEST_MODE=0
+
+while true; do
+    CURRENT_TIME=$(date +'%Y-%m-%d %H:%M:%S')
+    
+    case $TEST_MODE in
+        0)
+            # 模式0: MPTCP测试 + ping测试
+            echo "$CURRENT_TIME - 正在进行第${COUNTER}轮测试 (MPTCP模式)"
+            echo "测试内容: MPTCP iperf3 + eth1 ping + wwan0 ping"
+            
+            # 运行MPTCP iperf3测试
+            run_mptcp_iperf_test $COUNTER &
+            PID_IPERF_MPTCP=$!
+            
+            # 等待MPTCP测试完成
+            wait $PID_IPERF_MPTCP
+            
+            # 并行运行ping测试
+            run_ping_test "eth1" "$PING_ETH1_LOG" $COUNTER &
+            PID_PING_ETH1=$!
+            
+            run_ping_test "wwan0" "$PING_WWAN0_LOG" $COUNTER &
+            PID_PING_WWAN0=$!
+            
+            # 等待ping测试完成
+            wait $PID_PING_ETH1 $PID_PING_WWAN0
+            
+            # 切换到下一个测试模式
+            TEST_MODE=1
+            ;;
+            
+        1)
+            # 模式1: eth1单接口测试 + ping测试
+            echo "$CURRENT_TIME - 正在进行第${COUNTER}轮测试 (eth1单接口模式)"
+            echo "测试内容: eth1 iperf3 + eth1 ping + wwan0 ping"
+            
+            # 运行eth1单接口iperf3测试
+            run_eth1_iperf_test $COUNTER &
+            PID_IPERF_ETH1=$!
+            
+            # 等待eth1测试完成
+            wait $PID_IPERF_ETH1
+            
+            # 并行运行ping测试
+            run_ping_test "eth1" "$PING_ETH1_LOG" $COUNTER &
+            PID_PING_ETH1=$!
+            
+            run_ping_test "wwan0" "$PING_WWAN0_LOG" $COUNTER &
+            PID_PING_WWAN0=$!
+            
+            # 等待ping测试完成
+            wait $PID_PING_ETH1 $PID_PING_WWAN0
+            
+            # 切换到下一个测试模式
+            TEST_MODE=2
+            ;;
+            
+        2)
+            # 模式2: wwan0单接口测试 + ping测试
+            echo "$CURRENT_TIME - 正在进行第${COUNTER}轮测试 (wwan0单接口模式)"
+            echo "测试内容: wwan0 iperf3 + eth1 ping + wwan0 ping"
+            
+            # 运行wwan0单接口iperf3测试
+            run_wwan0_iperf_test $COUNTER &
+            PID_IPERF_WWAN0=$!
+            
+            # 等待wwan0测试完成
+            wait $PID_IPERF_WWAN0
+            
+            # 并行运行ping测试
+            run_ping_test "eth1" "$PING_ETH1_LOG" $COUNTER &
+            PID_PING_ETH1=$!
+            
+            run_ping_test "wwan0" "$PING_WWAN0_LOG" $COUNTER &
+            PID_PING_WWAN0=$!
+            
+            # 等待ping测试完成
+            wait $PID_PING_ETH1 $PID_PING_WWAN0
+            
+            # 切换回MPTCP测试模式
+            TEST_MODE=0
+            
+            # 增加计数器（完成一轮完整的测试循环）
+            COUNTER=$((COUNTER + 1))
+            ;;
+    esac
+    
+    echo "$(date +'%Y-%m-%d %H:%M:%S') - 当前测试模式完成"
+    echo "等待60秒后进行下一轮测试..."
+    echo ""
+    
+    # 等待60秒后进行下一轮测试
+    sleep 60
+done
