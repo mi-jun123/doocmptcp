@@ -1,0 +1,119 @@
+[
+  {
+    "file": "air.py",
+    "source": "deployment\\rk3588\\tc04_air_v1\\air.py",
+    "source_sha256": "afad2d01e9cbce07a62da8e7803d2771c115df1b901834668ea0b2774f75404c",
+    "sha256": "f35979663a4717c177bf3db31f6fcc2fe4125bd85c8de184265b07e011355532",
+    "replacements": [
+      [
+        "V3=BASE.parent/'tc04_v3'",
+        "V3=BASE\nsys.path.append(str(BASE.parent/'tc04_v3'))"
+      ],
+      [
+        "tc04_air_v1/releases/",
+        "tc04_flight_v1/releases/"
+      ],
+      [
+        "choices=range(8,81)",
+        "choices=range(8,601)"
+      ],
+      [
+        "metavar='8..80'",
+        "metavar='8..600'"
+      ]
+    ],
+    "replacements_note": "Authoritative complete difference is changes.diff; original generation replacements retained for history"
+  },
+  {
+    "file": "board_agent.py",
+    "source": "deployment\\rk3588\\tc04_air_v1\\board_agent.py",
+    "source_sha256": "c738687abc20ba46a8a39599b652aaaa4342b739cc9092658699eace5ae38077",
+    "sha256": "0e7062f8dcabe17734f7bb872dd1b0e24ca8a2bfcebafa67651dc84fb04d34c2",
+    "replacements": [
+      [
+        "13<=capture_seconds<=90",
+        "13<=capture_seconds<=610"
+      ]
+    ],
+    "replacements_note": "Authoritative complete difference is changes.diff; original generation replacements retained for history"
+  },
+  {
+    "file": "endpoint.py",
+    "source": "deployment\\rk3588\\tc04_v3\\endpoint.py",
+    "source_sha256": "0e908ab7d3a526ebab5f38b2de23286d8a225414713e40e3dd04549e23679863",
+    "sha256": "96211b4cf2e0b70a303a5d99ad685483d15fef187f0e15ba963d637195280f40",
+    "replacements": [
+      [
+        "8 <= cfg['max_duration_s'] <= 85",
+        "8 <= cfg['max_duration_s'] <= 605"
+      ]
+    ],
+    "replacements_note": "Authoritative complete difference is changes.diff; original generation replacements retained for history"
+  },
+  {
+    "file": "capture.py",
+    "source": "deployment\\rk3588\\tc04_v3\\capture.py",
+    "source_sha256": "438bba4e55e1f5d62bb884e589804040f77e9aaf54399dad955135c57811b052",
+    "sha256": "305fd0a8da6cdb911923a6b9ae038e817122bced497686c153784539e2c46d9a",
+    "replacements": [
+      [
+        "1<=a.seconds<=90",
+        "1<=a.seconds<=610"
+      ]
+    ],
+    "replacements_note": "Authoritative complete difference is changes.diff; original generation replacements retained for history"
+  },
+  {
+    "file": "wire.py",
+    "source": "deployment\\rk3588\\tc04_v3\\wire.py",
+    "source_sha256": "a04d06c034257e570b0c7541775e5f579fb01e485ed0da2d660a6d0494889e6c",
+    "sha256": "e060838230b94b0c20d4b67219f0db35fcc2766be9857fe80a27b7fc61f538bf",
+    "replacements": [],
+    "replacements_note": "Authoritative complete difference is changes.diff; original generation replacements retained for history"
+  },
+  {
+    "file": "health_v2.py",
+    "source": "deployment\\rk3588\\tc04_v3\\health_v2.py",
+    "source_sha256": "b89edecc8c45b1aaffd7bf9174ad63ee07782c0f80dba79639bd0896d19bb9fb",
+    "sha256": "e7915e07e1e6a01b3a3913f2f3078ce3153fd369f50db9b08f1e504d21590e37",
+    "replacements": [],
+    "replacements_note": "Authoritative complete difference is changes.diff; original generation replacements retained for history"
+  },
+  {
+    "file": "report.py",
+    "source": "deployment\\rk3588\\tc04_v3\\report.py",
+    "source_sha256": "33a5e18fe9f15e43526d2b9fea0a0d9cd728b583a0ce2f2ecb4d2ab772178604",
+    "sha256": "198aa60efdb74e8e6264b09bd5cef281e772562f0c01057ad95541c77ba6d17f",
+    "replacements": [],
+    "replacements_note": "Authoritative complete difference is changes.diff; original generation replacements retained for history"
+  },
+  {
+    "file": "natural.py",
+    "source": "deployment\\rk3588\\tc04_v3\\natural.py",
+    "source_sha256": "a7a577146bd745b8a86c3f1f145d7ed5cd6b74f6a92ebdf8c72e39ef5362e931",
+    "sha256": "8767ea0f8672b07a9d26bfd13ee07f5e4dfa9e2dbc47261a4e86e0386d12de72",
+    "replacements": [],
+    "replacements_note": "Authoritative complete difference is changes.diff; original generation replacements retained for history"
+  },
+  {
+    "file": "access.py",
+    "source": "deployment\\rk3588\\tc04_air_v1\\access.py",
+    "source_sha256": "ba457006d031350f8fb01123bad408ffd37193fbd8b48d71d10d2948cb84c5d1",
+    "sha256": "ba457006d031350f8fb01123bad408ffd37193fbd8b48d71d10d2948cb84c5d1",
+    "replacements": [],
+    "replacements_note": "Authoritative complete difference is changes.diff; original generation replacements retained for history"
+  },
+  {
+    "file": "run_local.ps1",
+    "source": "deployment\\rk3588\\tc04_air_v1\\run_local.ps1",
+    "source_sha256": "00eb31482569034491dd79ed7bc34e1614349941b66a1aaf2e2ab60854d6445f",
+    "sha256": "6977058dfb36b7b1c0fd238642173af50085b1b74d65deb1db2499e682eb34a3",
+    "replacements": [
+      [
+        "[ValidateRange(8,80)]",
+        "[ValidateRange(8,600)]"
+      ]
+    ],
+    "replacements_note": "Authoritative complete difference is changes.diff; original generation replacements retained for history"
+  }
+]

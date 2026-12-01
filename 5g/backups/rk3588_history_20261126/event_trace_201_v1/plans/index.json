@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "kind": "configuration_only_not_executed",
+  "cases": [
+    {
+      "case": "main_break_main_5g_p20_r1",
+      "scenario": "MAIN_BREAK",
+      "main_path": 0,
+      "target_path": 0,
+      "period_ms": 20,
+      "repeat": 1
+    }
+  ]
+}

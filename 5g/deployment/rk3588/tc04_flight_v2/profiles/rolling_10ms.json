@@ -1,0 +1,13 @@
+{
+  "failure_timeout_ms": 450,
+  "rtt_limit_ms": 150,
+  "service_fresh_ms": 180,
+  "confirmation_window_ms": 150,
+  "min_confirmations": 3,
+  "min_send_span_ms": 20,
+  "return_stable_ms": 500,
+  "min_dwell_ms": 1500,
+  "heartbeat_period_ms": 10,
+  "auto_return_preferred": false,
+  "preferred_path": 0
+}

@@ -1,0 +1,8 @@
+# Match the observed RM520N-CN USB identity, independently of ttyUSB numbering.
+ACTION!="add|change", GOTO="rm520n205_end"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="2c7c", ATTRS{idProduct}=="0801", ATTRS{product}=="RM520N-CN", ENV{RM520N205_USB}="1"
+SUBSYSTEM=="tty", ENV{RM520N205_USB}=="1", ENV{ID_USB_INTERFACE_NUM}=="02", SYMLINK+="rm520n-at", TAG+="systemd"
+# Match USB identity and interface attributes in separate rules: their parents differ.
+SUBSYSTEM=="usbmisc", ATTRS{idVendor}=="2c7c", ATTRS{idProduct}=="0801", ATTRS{product}=="RM520N-CN", ENV{RM520N205_USB}="1"
+SUBSYSTEM=="usbmisc", ENV{RM520N205_USB}=="1", ATTRS{bInterfaceNumber}=="04", DRIVERS=="qmi_wwan", SYMLINK+="rm520n-qmi", TAG+="systemd", ENV{SYSTEMD_ALIAS}+="/dev/rm520n-qmi", ENV{SYSTEMD_WANTS}+="ec20.service"
+LABEL="rm520n205_end"

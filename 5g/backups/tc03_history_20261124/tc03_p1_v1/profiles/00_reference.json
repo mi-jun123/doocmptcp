@@ -1,0 +1,47 @@
+{
+  "run_id": "tc03_REPLACE_unique",
+  "pair_id": "point_REPLACE_group01",
+  "profile": "formal",
+  "stage": "bench",
+  "waypoint": null,
+  "actual_agl_m": null,
+  "server_ipv4": "49.235.168.27",
+  "server_port": 35943,
+  "transport": "mptcp",
+  "modes": [
+    "A",
+    "B",
+    "C"
+  ],
+  "interfaces": {
+    "5g": "wwan0",
+    "radio": "eth1"
+  },
+  "gateway_ipv4": "192.168.1.201",
+  "gateway_observer_port": 35944,
+  "warmup_s": 10,
+  "window_s": 60,
+  "n": 10,
+  "payload_bytes": 16384,
+  "congestion_control": "rmptcp",
+  "max_mbps": null,
+  "sample_s": 0.5,
+  "source": {
+    "kind": "file",
+    "path": "/home/firefly/rmptcp_deploy/media/uav_dji_agriculture_aigei_42mb.mp4"
+  },
+  "mode_settle_s": 20,
+  "close_timeout_s": 10,
+  "io": {
+    "send_buffer_bytes": 524288,
+    "receive_buffer_bytes": null,
+    "preload_file": false,
+    "preload_limit_bytes": 67108864,
+    "batch_frames": 1
+  },
+  "measurement_reference_mbps": {
+    "A": 1000,
+    "B": 1000,
+    "C": 2000
+  }
+}

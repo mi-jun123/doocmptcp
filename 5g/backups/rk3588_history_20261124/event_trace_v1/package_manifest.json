@@ -1,0 +1,39 @@
+{
+  "kind": "deployment_only_no_experiment",
+  "created_at": "2026-10-24T20:41:35.314173+08:00",
+  "deployment_id": "trace_deploy_20261024_02",
+  "original_reference": {
+    "endpoint.py": "d74291190cf29902ef6e1b451476c5b63352b2d62952e5daf2ee153fb06a34ca",
+    "protocol.py": "b89edecc8c45b1aaffd7bf9174ad63ee07782c0f80dba79639bd0896d19bb9fb"
+  },
+  "files": {
+    "board_run.py": "89c823a4464be9b01e914622da63c0c18a417986bd8eb307222626e0a92e5a96",
+    "deploy_local.ps1": "f787de2462fe4158c2ffa0d0297796541eff0abedfe5a7048ad8e49efe4d7338",
+    "deploy_only.py": "4f87e3827527ae8d076d8706ef3f107e670853dc2f0b10922c4b9a7dfddf66ba",
+    "extract_events.py": "1e766c4c5513b7bb0e6058237c59a2192a23735d81650fa9964659dcb97a6914",
+    "original_v2/endpoint.py": "d74291190cf29902ef6e1b451476c5b63352b2d62952e5daf2ee153fb06a34ca",
+    "original_v2/protocol.py": "b89edecc8c45b1aaffd7bf9174ad63ee07782c0f80dba79639bd0896d19bb9fb",
+    "original_v2/reference.json": "c067c2eb499a6274bd3f9e0c8d53940b6acfdd69fdb1cd41da7b1f7956322c7c",
+    "plans/aux_break_main_5g_p10_r1/client.json": "da3ee08c61cebbe997913f6fde003413088f627da9e930842c9b110d208833db",
+    "plans/aux_break_main_5g_p10_r1/peer.json": "d906f32f4b85306abd446cea899281ab7e028de7bb977d705693c1ab6b0e28ca",
+    "plans/aux_break_main_5g_p20_r1/client.json": "babff2e3c44d74012a006be8285fe34ea1f583c88cc84793955fd736e571ca9f",
+    "plans/aux_break_main_5g_p20_r1/peer.json": "8b0060db97ed2cdc116a1672cd8aaa3ec60be7c7c0dfd3055ee101ff66bedf0a",
+    "plans/aux_break_main_radio_p10_r1/client.json": "8f714c5f2b90c1de6490976543ee95b6ccf5514beebe937042a9e54f5c7a7e7f",
+    "plans/aux_break_main_radio_p10_r1/peer.json": "d9742cf078bac29b045ca7690da817eec675bc2c80dab688d057f7153a2362ce",
+    "plans/aux_break_main_radio_p20_r1/client.json": "2dfa78a811abaaecbfa9276ed68af4e0708bec29db1122e802fdd94a1c80f022",
+    "plans/aux_break_main_radio_p20_r1/peer.json": "dea9f5b63d23f064307bc5c809529056f0d24a604e5f4e23832ea1d0ef5cd41e",
+    "plans/index.json": "d6bcee1e3562a435c5acc6494d8ca4c186b54c00ec1ed28e0e5d76e2b6df24d7",
+    "plans/main_break_main_5g_p10_r1/client.json": "8ca4f5ff689c72fdb74b88cdeb05c22e4203f6779ea1ff8a12f47cc495b74f5b",
+    "plans/main_break_main_5g_p10_r1/peer.json": "a4603b4d0de98aa5e0eb97ff63416a8cd40fd8c74e91bb382ec29ffe97ca0888",
+    "plans/main_break_main_5g_p20_r1/client.json": "b163fdc13c3c1a320cb9d6a1f693271fee15ee636a5e0b3bb4c9e25153d19282",
+    "plans/main_break_main_5g_p20_r1/peer.json": "633fde2abee071acf095138205b33bd7121cdbb12c63543fb37dbd24ca08addc",
+    "plans/main_break_main_radio_p10_r1/client.json": "dd3867e26232bbd6143cefc32e2b233619d6bc41a1d7c33bc0bf4d3c9b8c476a",
+    "plans/main_break_main_radio_p10_r1/peer.json": "d5bf390c00779250e9bbca6306b962d4753f28f53fe76520d45681ba7fc41a16",
+    "plans/main_break_main_radio_p20_r1/client.json": "819a0ddc795406a47979807e35906ed6b5537c2b6e889e45d3a8eafebcd2e064",
+    "plans/main_break_main_radio_p20_r1/peer.json": "afb5c7cc4197c08010a3d03024b5e4075fe53e300ba56dec4070bcdc607f8efe",
+    "prepare.py": "83248690eb04ef8e5a4f6029d3b312c470a73806e0243676875a06ad3d34367a",
+    "README.md": "d0d8c6c52fb1e9b7656696ec8a5731e8985a5054e895e056750313276b374206"
+  },
+  "tests_run": 0,
+  "experiments_started": 0
+}

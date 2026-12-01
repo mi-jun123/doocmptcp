@@ -1,0 +1,34 @@
+param([ValidateSet('inspect','deploy','preflight','start','status','stop','collect','native-smoke','watchdog-check','path-prepare','path-release')][string]$Action='inspect',
+      [Parameter(Mandatory=$true)][string]$RunId,[string]$ConfigPath)
+$ErrorActionPreference='Stop'
+if($RunId -notmatch '^[A-Za-z0-9_-]{1,60}$'){throw 'Invalid run id'}
+$tc03Root=Split-Path (Split-Path (Split-Path $PSScriptRoot -Parent) -Parent) -Parent
+$tc03Previous=$env:RK3588_SSH_PASSWORD
+$tc03PreviousConsoleEncoding=[Console]::OutputEncoding
+$tc03PreviousPipeEncoding=$OutputEncoding
+try {
+    $tc03Utf8=[System.Text.UTF8Encoding]::new($false)
+    [Console]::OutputEncoding=$tc03Utf8
+    $OutputEncoding=$tc03Utf8
+    if(-not $env:RK3588_SSH_PASSWORD){
+        $tc03Cipher=(Select-String -LiteralPath (Join-Path $tc03Root '.local/rk3588_credentials.md') -Pattern '^DPAPI: ').Line
+        if(-not $tc03Cipher){throw 'Board credential missing; set RK3588_SSH_PASSWORD locally.'}
+        $tc03Secure=ConvertTo-SecureString $tc03Cipher.Substring(7)
+        $env:RK3588_SSH_PASSWORD=[System.Net.NetworkCredential]::new('firefly',$tc03Secure).Password
+    }
+    if($Action -eq 'inspect'){
+        & python -X utf8 -B (Join-Path $PSScriptRoot 'inspect_boards.py') --output (Join-Path $tc03Root "experiments/new_runs/rk3588/$RunId")
+    } else {
+        $tc03Args=@($Action,'--run-id',$RunId)
+        if($ConfigPath){$tc03Args+=@('--config',$ConfigPath)}
+        & python -X utf8 -B (Join-Path $PSScriptRoot 'manage.py') @tc03Args
+    }
+    $tc03Exit=$LASTEXITCODE
+} finally {
+    [Console]::OutputEncoding=$tc03PreviousConsoleEncoding
+    $OutputEncoding=$tc03PreviousPipeEncoding
+    if($null -eq $tc03Previous){Remove-Item Env:RK3588_SSH_PASSWORD -ErrorAction SilentlyContinue}
+    else{$env:RK3588_SSH_PASSWORD=$tc03Previous}
+    Remove-Variable tc03Cipher,tc03Secure,tc03Previous -ErrorAction SilentlyContinue
+}
+exit $tc03Exit

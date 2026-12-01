@@ -1,0 +1,11 @@
+// DDQN Architecture
+digraph {
+	RM [label="Replay Memory" shape=cylinder]
+	Online [label="Online Q-Net(θ)" shape=box]
+	Target [label="Target Q-Net(θ⁻)" shape=box]
+	Env [label="UAV Environment" shape=box]
+	RM -> Online
+	Online -> Env
+	Env -> RM
+	Online -> Target
+}

@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "kind": "configuration_only_not_executed",
+  "cases": [
+    {
+      "case": "aux_break_main_5g_p10_r1",
+      "scenario": "AUX_BREAK",
+      "main_path": 0,
+      "target_path": 1,
+      "period_ms": 10,
+      "repeat": 1
+    },
+    {
+      "case": "aux_break_main_5g_p20_r1",
+      "scenario": "AUX_BREAK",
+      "main_path": 0,
+      "target_path": 1,
+      "period_ms": 20,
+      "repeat": 1
+    },
+    {
+      "case": "aux_break_main_radio_p10_r1",
+      "scenario": "AUX_BREAK",
+      "main_path": 1,
+      "target_path": 0,
+      "period_ms": 10,
+      "repeat": 1
+    },
+    {
+      "case": "aux_break_main_radio_p20_r1",
+      "scenario": "AUX_BREAK",
+      "main_path": 1,
+      "target_path": 0,
+      "period_ms": 20,
+      "repeat": 1
+    },
+    {
+      "case": "main_break_main_5g_p10_r1",
+      "scenario": "MAIN_BREAK",
+      "main_path": 0,
+      "target_path": 0,
+      "period_ms": 10,
+      "repeat": 1
+    },
+    {
+      "case": "main_break_main_5g_p20_r1",
+      "scenario": "MAIN_BREAK",
+      "main_path": 0,
+      "target_path": 0,
+      "period_ms": 20,
+      "repeat": 1
+    },
+    {
+      "case": "main_break_main_radio_p10_r1",
+      "scenario": "MAIN_BREAK",
+      "main_path": 1,
+      "target_path": 1,
+      "period_ms": 10,
+      "repeat": 1
+    },
+    {
+      "case": "main_break_main_radio_p20_r1",
+      "scenario": "MAIN_BREAK",
+      "main_path": 1,
+      "target_path": 1,
+      "period_ms": 20,
+      "repeat": 1
+    }
+  ]
+}

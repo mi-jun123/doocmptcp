@@ -1,0 +1,695 @@
+[
+  {
+    "path": "tc03_v1",
+    "source": "deployment/rk3588/tc03_v1",
+    "archive": "backups/rk3588_history_20261124/tc03_v1",
+    "files": [
+      {
+        "file": "tc03_v1\\capture.py",
+        "sha256": "79EB2167DFCE9519BDE5DD2A7FA526F0615328546F3B4B13E91AC973B06FE280"
+      },
+      {
+        "file": "tc03_v1\\common.py",
+        "sha256": "EC146074FFA5D905E1481EADF7FD4CC24FE090EE60287E17FEECDA327AD65610"
+      },
+      {
+        "file": "tc03_v1\\config.example.json",
+        "sha256": "D7F5090575D7D05B29805F7B30495BFB0DAC3289BD8916FF4E9CADE235E2F808"
+      },
+      {
+        "file": "tc03_v1\\gateway.py",
+        "sha256": "EEABEE936F789D626566F7756EF06C28EF023A60F81622D0B49ADFDBE249E7F4"
+      },
+      {
+        "file": "tc03_v1\\guard.py",
+        "sha256": "5C276229D62FFC0CB84ADAE5DC24F0EFBC7D776C3B25F1887FC253DFD1924F17"
+      },
+      {
+        "file": "tc03_v1\\inspect_boards.py",
+        "sha256": "797AF4B0294485E6BE8DF55A8DA03A1CF3C44908C34360D1E64FCE450FB8B25A"
+      },
+      {
+        "file": "tc03_v1\\manage.py",
+        "sha256": "15D41A330693125548C6C944EC1DBD25E5D3E0936F1B27FDA56AC7865717A432"
+      },
+      {
+        "file": "tc03_v1\\monitor.py",
+        "sha256": "B72A3D6E147E083D71649D0C607577D546310FC1224A8C38EAADE910E7AD5AF9"
+      },
+      {
+        "file": "tc03_v1\\native_smoke.py",
+        "sha256": "5ACEDD55680A7D3029BE1E34D61A061B75C919AAE5472A6D9E84D9D9E05C82A7"
+      },
+      {
+        "file": "tc03_v1\\native.py",
+        "sha256": "8AEECB0A71403E64457B271E1F610EE75877816AF7907AEE401116FB30F08810"
+      },
+      {
+        "file": "tc03_v1\\path_lease.py",
+        "sha256": "1EE732341A0B742ACAA4957DE75C824F5D06CD9B5E6AD3FCFCBE353BF2338624"
+      },
+      {
+        "file": "tc03_v1\\README.md",
+        "sha256": "4AF65DF4E0088F8A5839254A49F4FF80215237D78ACC9815566C8AF7173B2E53"
+      },
+      {
+        "file": "tc03_v1\\receiver.py",
+        "sha256": "29F3B39FBDA5E05A6BAD5DF479C975A02FEB422B7D4EE5BA41CCC1635533F2A1"
+      },
+      {
+        "file": "tc03_v1\\report.py",
+        "sha256": "53C6BF3AA98BF69926DA678E5D9D951E36392E7D04200F34BF4EDBA49690FFCC"
+      },
+      {
+        "file": "tc03_v1\\run_local.ps1",
+        "sha256": "02DF4B968C75D3166ED6DA159EA67EC2243F04B2BAF803AF1A3F6EBEC3832DA3"
+      },
+      {
+        "file": "tc03_v1\\run_trial.ps1",
+        "sha256": "1A408485B2D525DD5F595BDEE9593F2383CBADE8857D965408516BEAE6579180"
+      },
+      {
+        "file": "tc03_v1\\sender.py",
+        "sha256": "9B93714E4524C72A9BBE9A75E1BDC6421F64FC0A4553E7D31857CFF492859D50"
+      },
+      {
+        "file": "tc03_v1\\tc03.py",
+        "sha256": "2190154DEB651297E05214193102BC1B84EA212480C6C3CE6EC5AD5AE838BB9F"
+      },
+      {
+        "file": "tc03_v1\\test_tc03.py",
+        "sha256": "97DF4DD00B53A1AFBCC08CB92A4DE6DDDAC313302972F3B3C072899065A1BCF2"
+      },
+      {
+        "file": "tc03_v1\\__pycache__\\manage.cpython-311.pyc",
+        "sha256": "B7E3917456C4B24E32CCD117CC86C0D54198E4D471FC432B3FD57252569E4938"
+      }
+    ]
+  },
+  {
+    "path": "tc03_v1_3",
+    "source": "deployment/rk3588/tc03_v1_3",
+    "archive": "backups/rk3588_history_20261124/tc03_v1_3",
+    "files": [
+      {
+        "file": "tc03_v1_3\\capture.py",
+        "sha256": "56EAA525EAD49CAA3FA106006EB4938354C18BAE54AD4330958C3999E67A1460"
+      },
+      {
+        "file": "tc03_v1_3\\cc_gate.py",
+        "sha256": "ACC103CD854D34E9DDDF6B58E4C10320B8F05821F2C58E47A21F2C6F9CFB0C4B"
+      },
+      {
+        "file": "tc03_v1_3\\closing.py",
+        "sha256": "4E10988521864490495B367AFB725838D20CD78900FD06952E5147870EF83D3E"
+      },
+      {
+        "file": "tc03_v1_3\\common.py",
+        "sha256": "AF0FC9D0862B6BC7ACCD70DBEBC6475BAA08C697335DC3B34BC058E87ED2E3C0"
+      },
+      {
+        "file": "tc03_v1_3\\config.example.json",
+        "sha256": "E198507A0C800E25199015D203645D44E14CB6875DE6833C5FCC57CDB850BF94"
+      },
+      {
+        "file": "tc03_v1_3\\gateway.py",
+        "sha256": "A40411D0A0673CBEF72A4117647F8F8A4EB4B6CBE4B8B1AAF4E895FE4A012ADF"
+      },
+      {
+        "file": "tc03_v1_3\\guard.py",
+        "sha256": "D4367BDB836BCDF51E4B49A297EE6A7A614D69CD7685E2501354E493C47D3C0C"
+      },
+      {
+        "file": "tc03_v1_3\\inspect_boards.py",
+        "sha256": "797AF4B0294485E6BE8DF55A8DA03A1CF3C44908C34360D1E64FCE450FB8B25A"
+      },
+      {
+        "file": "tc03_v1_3\\manage.py",
+        "sha256": "F79025BA7FD503F4A48567625BCF4E2FFAE60043FC37201ADCCE0B57D70C6EB1"
+      },
+      {
+        "file": "tc03_v1_3\\monitor.py",
+        "sha256": "02DB43509E774D4DDA79272014BED48826FB81B2C7FAC47DB4E8E3E21EEFADD4"
+      },
+      {
+        "file": "tc03_v1_3\\native_smoke.py",
+        "sha256": "AE59CDE186427D64C79712934583BA76F06FED9FE3796DFE8AB630AF892401F7"
+      },
+      {
+        "file": "tc03_v1_3\\native.py",
+        "sha256": "B05E93A7F4D2FADC3576A9CAAA213A1F9782AC9B3EDB0B2F45B6DB0A4632CA49"
+      },
+      {
+        "file": "tc03_v1_3\\path_lease.py",
+        "sha256": "A2808545277A5F02E6AC7A43197AA5E0EC7E95A51376C2BC872A2C74024D7CBC"
+      },
+      {
+        "file": "tc03_v1_3\\README.md",
+        "sha256": "5262A2AF88142C57197C68DE2675E5F9CD3B9CF815395C0DEFF687EB2DBC60FE"
+      },
+      {
+        "file": "tc03_v1_3\\receiver.py",
+        "sha256": "8B08C480B03F6D18832634225E3AA17C0B4C2BE378AA902EEB1B27C0CE08450A"
+      },
+      {
+        "file": "tc03_v1_3\\report.py",
+        "sha256": "94630B1C0B0538FAF80C6A58DF5087A77911746B7BFB9885E155625B9F72FFDA"
+      },
+      {
+        "file": "tc03_v1_3\\run_local.ps1",
+        "sha256": "33F0B016065ADE191EC08DA5B4F9B82CCCF1DCE60399E12B78F4808B979DBD09"
+      },
+      {
+        "file": "tc03_v1_3\\run_trial.ps1",
+        "sha256": "0413883C8305B6A39AEAE7BE0CF42D2602C68BB85652D34621D821ACEB000E60"
+      },
+      {
+        "file": "tc03_v1_3\\sender.py",
+        "sha256": "75D00D808DDC17661E5A0C5BCF0B275C1843C01616E10639ADBF01B5D08BA28A"
+      },
+      {
+        "file": "tc03_v1_3\\tc03.py",
+        "sha256": "9E7CA9543FFE5170FE1C5B0F47DE23BD5F6F92529A44F70318E6A122ACCCD2CB"
+      },
+      {
+        "file": "tc03_v1_3\\test_cc_gate.py",
+        "sha256": "399573EA3086F3EA84BCD910FF6BE254D3D31364490ECF005D6053403377AA04"
+      },
+      {
+        "file": "tc03_v1_3\\test_closing.py",
+        "sha256": "2E2873B30AB4B96EC3B437F087B3AC18884B1FE6DF52640C5E419B24FC3C1FBF"
+      },
+      {
+        "file": "tc03_v1_3\\test_fixes.py",
+        "sha256": "41FF3518DE7D639EE0B5DE1AD6FBE7F40C6B510D1777F7E5B3D788DBCE2690C2"
+      },
+      {
+        "file": "tc03_v1_3\\test_tc03.py",
+        "sha256": "82426FC3B347B2C9A611D62B1321E8249ACA3456BA7762862A0D3E06710DA6D2"
+      },
+      {
+        "file": "tc03_v1_3\\transition.py",
+        "sha256": "53758206B15A9D9C10A62026A8F162F21A1CB99C622EC4062F3737CC1A4CC60E"
+      }
+    ]
+  },
+  {
+    "path": "parallel_tcp_v1",
+    "source": "deployment/rk3588/parallel_tcp_v1",
+    "archive": "backups/rk3588_history_20261124/parallel_tcp_v1",
+    "files": [
+      {
+        "file": "parallel_tcp_v1\\control.py",
+        "sha256": "2EFFF792060BDE5844A0FDDEA63EB765106A40EA5095E8CB8E4DC6C41A58B470"
+      },
+      {
+        "file": "parallel_tcp_v1\\diagnose.py",
+        "sha256": "EB53C25326CEA2E44ED3F9E74190FBE7FD9DDA536383C84A3B91F22D73A6361C"
+      },
+      {
+        "file": "parallel_tcp_v1\\parallel_tcp.py",
+        "sha256": "B7C3023DA819E8A59B5AEAA3426A30069C1C9F64333766CD41C96BCF4166F5D0"
+      },
+      {
+        "file": "parallel_tcp_v1\\progress.py",
+        "sha256": "FAE64616F2D35D0F7041F98F5966D2C981D4054DDAA120EFD643AF28C6145089"
+      },
+      {
+        "file": "parallel_tcp_v1\\README.md",
+        "sha256": "5B3861D85B900304CA6DB626DA991AFEA506D102D790CE37A5715E5058B2B0BE"
+      },
+      {
+        "file": "parallel_tcp_v1\\run_local.ps1",
+        "sha256": "90F6FA9DED825BC60DBD6A2BD311E83F3BD2A1F7FA12836C2FAF9AEDABA0F58F"
+      },
+      {
+        "file": "parallel_tcp_v1\\test_parallel.py",
+        "sha256": "9CC19DDCFB9FAAE53CFFD7B350987F4B56D6849E181EDE8EDB845EBD9595D7DD"
+      },
+      {
+        "file": "parallel_tcp_v1\\verify.py",
+        "sha256": "E022B42430451D7F8FC7A1C62D39C5030B4B4B55274E399432C5AD1137E476A1"
+      }
+    ]
+  },
+  {
+    "path": "parallel_tcp_v1_1",
+    "source": "deployment/rk3588/parallel_tcp_v1_1",
+    "archive": "backups/rk3588_history_20261124/parallel_tcp_v1_1",
+    "files": [
+      {
+        "file": "parallel_tcp_v1_1\\control.py",
+        "sha256": "AA880C2E6AB7FB1B4DB448DA44949C48233B1BE2EA5EB2B972D9D18715E75828"
+      },
+      {
+        "file": "parallel_tcp_v1_1\\gateway_monitor.py",
+        "sha256": "87E9A4F4609991FE84CD24BEBDECBEE7324978351079F9AC84765D66A43908E4"
+      },
+      {
+        "file": "parallel_tcp_v1_1\\parallel_tcp.py",
+        "sha256": "90EE76E7D4DF04F8EB225A2EA1788FB5DA1A619C10BACD37636705DB1E740150"
+      },
+      {
+        "file": "parallel_tcp_v1_1\\progress.py",
+        "sha256": "A096F4ED728EAD010712AB068661F8489ADF49F1B1F623391C5CD739BB354BAD"
+      },
+      {
+        "file": "parallel_tcp_v1_1\\README.md",
+        "sha256": "C139A4A4C069CCF761C8CC4F99D14627AA3E8E3285C35EA9503705AD08A16C3F"
+      },
+      {
+        "file": "parallel_tcp_v1_1\\run_local.ps1",
+        "sha256": "5CEA81701A2CB38F6ABD237D572F1B84D26507FF4165648AFA20C1C5F6E622A3"
+      },
+      {
+        "file": "parallel_tcp_v1_1\\test_parallel.py",
+        "sha256": "E419E6FF9CD7593FAF6F7B9738ECD5090A07890075F8214E05700EE78DB5A5D4"
+      },
+      {
+        "file": "parallel_tcp_v1_1\\verify.py",
+        "sha256": "CB4243FA62EF6148EB58346E45636543976BF04A88ECAB5E45577F4338FB720F"
+      }
+    ]
+  },
+  {
+    "path": "rmptcp_v2",
+    "source": "deployment/rk3588/rmptcp_v2",
+    "archive": "backups/rk3588_history_20261124/rmptcp_v2",
+    "files": [
+      {
+        "file": "rmptcp_v2\\build_inventory.py",
+        "sha256": "2D8005993CBAF6D5205870332D4BF7130725EC7476BF15AEF8D72E9597841178"
+      },
+      {
+        "file": "rmptcp_v2\\INTEGRATED_PLAN_20261104.md",
+        "sha256": "30B31F9F7E973963CC205C8589EFAD616802173F128215AE14BE0487808DE89F"
+      },
+      {
+        "file": "rmptcp_v2\\inventory.py",
+        "sha256": "AF100C435743AC81F2627AA293AD80B8EC74308525911FC742D3C9ABAE23FE7D"
+      },
+      {
+        "file": "rmptcp_v2\\PLAN.md",
+        "sha256": "19C58C7D538CE8932CAEC25E5E3B9644BE6647856F88F64C5610F594365156EE"
+      },
+      {
+        "file": "rmptcp_v2\\README.md",
+        "sha256": "38433659FE49ABF2B464063F04CBBBCA261B0F29D50352D4480C492932A198A4"
+      },
+      {
+        "file": "rmptcp_v2\\run.ps1",
+        "sha256": "C0F527F890EBA1ED9634135AFD5178C0CD2DDFBB329542B76A970527C57DBDBF"
+      }
+    ]
+  },
+  {
+    "path": "event_trace_v1",
+    "source": "deployment/rk3588/event_trace_v1",
+    "archive": "backups/rk3588_history_20261124/event_trace_v1",
+    "files": [
+      {
+        "file": "event_trace_v1\\board_run.py",
+        "sha256": "D346645CBC27FBA5D38AB0BB1AC47913CC167E0B74F905A79FE8B699169C41C1"
+      },
+      {
+        "file": "event_trace_v1\\deploy_local.ps1",
+        "sha256": "F787DE2462FE4158C2FFA0D0297796541EFF0ABEDFE5A7048AD8E49EFE4D7338"
+      },
+      {
+        "file": "event_trace_v1\\deploy_only.py",
+        "sha256": "4F87E3827527AE8D076D8706EF3F107E670853DC2F0B10922C4B9A7DFDDF66BA"
+      },
+      {
+        "file": "event_trace_v1\\extract_events.py",
+        "sha256": "1E766C4C5513B7BB0E6058237C59A2192A23735D81650FA9964659DCB97A6914"
+      },
+      {
+        "file": "event_trace_v1\\handover_report.py",
+        "sha256": "90735431DA882F96D7BC8B0A09829091FA2BB276102D09ABF066EA55AF3D68EE"
+      },
+      {
+        "file": "event_trace_v1\\package_manifest.json",
+        "sha256": "2DBBC99BD08B4A66052403A8BA9DEF9D5466FB6E409CCDAF884FBDB68CD1DDBF"
+      },
+      {
+        "file": "event_trace_v1\\prepare.py",
+        "sha256": "83248690EB04EF8E5A4F6029D3B312C470A73806E0243676875A06AD3D34367A"
+      },
+      {
+        "file": "event_trace_v1\\README.md",
+        "sha256": "B887A6D158C2BECDBB39E94271ADB99A2782F6F62F588AB1B2D98AFAEDDC0F08"
+      },
+      {
+        "file": "event_trace_v1\\run_handover_local.ps1",
+        "sha256": "99BFA5C5AA7B5C4944F5709AB822D2AA83D833893DF4BD1982610B888DCF1B4B"
+      },
+      {
+        "file": "event_trace_v1\\run_handover.py",
+        "sha256": "B91B516B70E707A16AA6425D8DF15D30AB71744F00E1BCDABDBACA0C2C368FA4"
+      },
+      {
+        "file": "event_trace_v1\\run_short_local.ps1",
+        "sha256": "81E3543FAC3E246BC1C9DDD1E9134CB82049434EA9FF85D01B497BC409727E76"
+      },
+      {
+        "file": "event_trace_v1\\run_short.py",
+        "sha256": "E38B2545FFC7733B90D076129316DF994E4A07E8549AAD5DE61A4B173D896D5E"
+      },
+      {
+        "file": "event_trace_v1\\test_handover_report.py",
+        "sha256": "C38583CC4B32715CCF6804F9DA74847D2DAF882F7CA3C506A88E5AFFE9B4F8BE"
+      },
+      {
+        "file": "event_trace_v1\\verify_after.py",
+        "sha256": "D457489E5B57C89FE8CA322BFDA2FBFD95B5DCC53893FD1DABBCB5B0EA19611E"
+      },
+      {
+        "file": "event_trace_v1\\original_v2\\endpoint.py",
+        "sha256": "D74291190CF29902EF6E1B451476C5B63352B2D62952E5DAF2EE153FB06A34CA"
+      },
+      {
+        "file": "event_trace_v1\\original_v2\\protocol.py",
+        "sha256": "B89EDECC8C45B1AAFFD7BF9174AD63EE07782C0F80DBA79639BD0896D19BB9FB"
+      },
+      {
+        "file": "event_trace_v1\\original_v2\\reference.json",
+        "sha256": "C067C2EB499A6274BD3F9E0C8D53940B6ACFDD69FDB1CD41DA7B1F7956322C7C"
+      },
+      {
+        "file": "event_trace_v1\\plans\\index.json",
+        "sha256": "D6BCEE1E3562A435C5ACC6494D8CA4C186B54C00EC1ED28E0E5D76E2B6DF24D7"
+      },
+      {
+        "file": "event_trace_v1\\plans\\aux_break_main_5g_p10_r1\\client.json",
+        "sha256": "DA3EE08C61CEBBE997913F6FDE003413088F627DA9E930842C9B110D208833DB"
+      },
+      {
+        "file": "event_trace_v1\\plans\\aux_break_main_5g_p10_r1\\peer.json",
+        "sha256": "D906F32F4B85306ABD446CEA899281AB7E028DE7BB977D705693C1AB6B0E28CA"
+      },
+      {
+        "file": "event_trace_v1\\plans\\aux_break_main_5g_p20_r1\\client.json",
+        "sha256": "BABFF2E3C44D74012A006BE8285FE34EA1F583C88CC84793955FD736E571CA9F"
+      },
+      {
+        "file": "event_trace_v1\\plans\\aux_break_main_5g_p20_r1\\peer.json",
+        "sha256": "8B0060DB97ED2CDC116A1672CD8AAA3EC60BE7C7C0DFD3055EE101FF66BEDF0A"
+      },
+      {
+        "file": "event_trace_v1\\plans\\aux_break_main_radio_p10_r1\\client.json",
+        "sha256": "8F714C5F2B90C1DE6490976543EE95B6CCF5514BEEBE937042A9E54F5C7A7E7F"
+      },
+      {
+        "file": "event_trace_v1\\plans\\aux_break_main_radio_p10_r1\\peer.json",
+        "sha256": "D9742CF078BAC29B045CA7690DA817EEC675BC2C80DAB688D057F7153A2362CE"
+      },
+      {
+        "file": "event_trace_v1\\plans\\aux_break_main_radio_p20_r1\\client.json",
+        "sha256": "2DFA78A811ABAAECBFA9276ED68AF4E0708BEC29DB1122E802FDD94A1C80F022"
+      },
+      {
+        "file": "event_trace_v1\\plans\\aux_break_main_radio_p20_r1\\peer.json",
+        "sha256": "DEA9F5B63D23F064307BC5C809529056F0D24A604E5F4E23832EA1D0EF5CD41E"
+      },
+      {
+        "file": "event_trace_v1\\plans\\main_break_main_5g_p10_r1\\client.json",
+        "sha256": "8CA4F5FF689C72FDB74B88CDEB05C22E4203F6779EA1FF8A12F47CC495B74F5B"
+      },
+      {
+        "file": "event_trace_v1\\plans\\main_break_main_5g_p10_r1\\peer.json",
+        "sha256": "A4603B4D0DE98AA5E0EB97FF63416A8CD40FD8C74E91BB382EC29FFE97CA0888"
+      },
+      {
+        "file": "event_trace_v1\\plans\\main_break_main_5g_p20_r1\\client.json",
+        "sha256": "B163FDC13C3C1A320CB9D6A1F693271FEE15EE636A5E0B3BB4C9E25153D19282"
+      },
+      {
+        "file": "event_trace_v1\\plans\\main_break_main_5g_p20_r1\\peer.json",
+        "sha256": "633FDE2ABEE071ACF095138205B33BD7121CDBB12C63543FB37DBD24CA08ADDC"
+      },
+      {
+        "file": "event_trace_v1\\plans\\main_break_main_radio_p10_r1\\client.json",
+        "sha256": "DD3867E26232BBD6143CEFC32E2B233619D6BC41A1D7C33BC0BF4D3C9B8C476A"
+      },
+      {
+        "file": "event_trace_v1\\plans\\main_break_main_radio_p10_r1\\peer.json",
+        "sha256": "D5BF390C00779250E9BBCA6306B962D4753F28F53FE76520D45681BA7FC41A16"
+      },
+      {
+        "file": "event_trace_v1\\plans\\main_break_main_radio_p20_r1\\client.json",
+        "sha256": "819A0DDC795406A47979807E35906ED6B5537C2B6E889E45D3A8EAFEBCD2E064"
+      },
+      {
+        "file": "event_trace_v1\\plans\\main_break_main_radio_p20_r1\\peer.json",
+        "sha256": "AFB5C7CC4197C08010A3D03024B5E4075FE53E300BA56DEC4070BCDC607F8EFE"
+      }
+    ]
+  },
+  {
+    "path": "rm520n205_v1",
+    "source": "deployment/rk3588/rm520n205_v1",
+    "archive": "backups/rk3588_history_20261124/rm520n205_v1",
+    "files": [
+      {
+        "file": "rm520n205_v1\\78-rm520n205.rules",
+        "sha256": "27A8027B19B93436412A85B6197347D2FB46DBD087A50EC5B24384FB7B148D3D"
+      },
+      {
+        "file": "rm520n205_v1\\build_stage.py",
+        "sha256": "06E8C00305DAB8B5FB5D95236DD3396247FE83CFFE93F6C53B7993CD2579CECD"
+      },
+      {
+        "file": "rm520n205_v1\\ec20.service",
+        "sha256": "983D092A302408434D61224404DB2FF34641B2C45E2E4832C6F28AC27A8E2F51"
+      },
+      {
+        "file": "rm520n205_v1\\README.md",
+        "sha256": "1B0866F1FDEB29ECD1AABC5E197E5382D5F069141396423B8BBE75A8963CA461"
+      },
+      {
+        "file": "rm520n205_v1\\rm520n205-dial.py",
+        "sha256": "1D4DD94ACF943BAC0ABE509926E9002ADED2C745FF60312A95F2F130BAEE16CD"
+      },
+      {
+        "file": "rm520n205_v1\\rollback_staged.py",
+        "sha256": "3AF541CF8937ED1E7083D516B05984F389F55464B8152CBB1A6787EC5FEEF7F9"
+      },
+      {
+        "file": "rm520n205_v1\\run_step.ps1",
+        "sha256": "DBBFB402ADB463A274318D5D3602F0EB42D169504B22D7739771978B3FB9B341"
+      },
+      {
+        "file": "rm520n205_v1\\trial_remote.py",
+        "sha256": "B65C4710725612C55CC5BDF60D9CA7C771C12E8E6D2C6DBB7FF34D58C2BC71FE"
+      }
+    ]
+  },
+  {
+    "path": "test_logging_v1",
+    "source": "deployment/rk3588/test_logging_v1",
+    "archive": "backups/rk3588_history_20261124/test_logging_v1",
+    "files": [
+      {
+        "file": "test_logging_v1\\evaluate.py",
+        "sha256": "E6A742A1F1F812459731C184BD2F980346E8C7E68CBAFC8092A041BE447E0AB6"
+      },
+      {
+        "file": "test_logging_v1\\event_template.json",
+        "sha256": "3710708EF6527928515CC3286513DFBFC8320B940CB550057E16BC5453A8847D"
+      },
+      {
+        "file": "test_logging_v1\\import_v2.py",
+        "sha256": "B2F92D0E1026D3EE0BEBDAA5102E5C2137336F4C902A746A7A1D9CBF23D2A80C"
+      },
+      {
+        "file": "test_logging_v1\\logbook.py",
+        "sha256": "3FED5600E64F2FF37A206EAB81CB639D9CF0FF574A56EC7FA7E36700AC3D82B8"
+      },
+      {
+        "file": "test_logging_v1\\metadata_template.json",
+        "sha256": "C91E730DC16EB0A6CD2E76C7948DE447C7F0DA74AF1EF1F9CE31BFC9A83B3971"
+      },
+      {
+        "file": "test_logging_v1\\README.md",
+        "sha256": "CAF0FCEC316E002FDBA5625FD1DD80414C2409C7FDE1CF514F664159C676A386"
+      },
+      {
+        "file": "test_logging_v1\\sync_template.json",
+        "sha256": "975D39BE6F3599D68D04F3C0708AF7626889195FE95A80A7E2D1460F63873A8F"
+      },
+      {
+        "file": "test_logging_v1\\test_logging.py",
+        "sha256": "42966E779C66F705A59109D89A16F8A2D3338D523C7E2E8C61BBA21150486C20"
+      }
+    ]
+  },
+  {
+    "path": "switching_experiment",
+    "source": "deployment/rk3588/switching_experiment",
+    "archive": "backups/rk3588_history_20261124/switching_experiment",
+    "files": [
+      {
+        "file": "switching_experiment\\analyze_ping.py",
+        "sha256": "E7411A674EEBCC91F3B052A51C9747497968497BD6D30C27B45C9AC94838F19D"
+      },
+      {
+        "file": "switching_experiment\\BOARD_COMMANDS.md",
+        "sha256": "10BEC4AE3ABA923BE11B8D828F5D2BDD1CA2B6DA4DD0BCB0ADB0245005F2A396"
+      },
+      {
+        "file": "switching_experiment\\capture_ping.py",
+        "sha256": "46823F94FE6E45A7FEC71B4B50AE72D1F15CA2CB78EA60B76EDE95BDC0858E2F"
+      },
+      {
+        "file": "switching_experiment\\common.py",
+        "sha256": "B79E94EDD5AF8503CE57F57C5B39D40B6F2ED80539A753ACAC40329C0F660F84"
+      },
+      {
+        "file": "switching_experiment\\link_control.py",
+        "sha256": "C3A48076DEA3FE83B5AF4E9F50C839A68FC5533F3FA0F43FED94B34836107C4A"
+      },
+      {
+        "file": "switching_experiment\\ping_test.py",
+        "sha256": "A549489FF6C924CCBD52CE3222D5A654E4EE73AA2D0163D2DBB127883AA4566C"
+      },
+      {
+        "file": "switching_experiment\\README.md",
+        "sha256": "357FAAD71F9F169F2F0D51188D75956BE6DDD3DD70D935CF4DB886528BEB7057"
+      },
+      {
+        "file": "switching_experiment\\run_local.ps1",
+        "sha256": "4B12D0FB0780D4D786ABA579FE8659D00F73946555B7F36B052D77105AC73D70"
+      },
+      {
+        "file": "switching_experiment\\run_on_206.py",
+        "sha256": "6615C799D54045908259205A9596E19FB1A155E2FD1321B069D1921893DFAE02"
+      },
+      {
+        "file": "switching_experiment\\run_switch_test.py",
+        "sha256": "9CA908D3FA510CB4171151F5A18C8F42F82DDBE9A8985F8E499A7D02EE7EACD6"
+      },
+      {
+        "file": "switching_experiment\\__pycache__\\common.cpython-311.pyc",
+        "sha256": "527B24BA655E58603469825733195D296B249E8AE20DBC59869E9B3BDB714776"
+      },
+      {
+        "file": "switching_experiment\\__pycache__\\run_on_206.cpython-311.pyc",
+        "sha256": "BA39390D66FCEA838FE5BFC4E5A58E293016597D2C3B060F99754B89FA2152DE"
+      },
+      {
+        "file": "switching_experiment\\__pycache__\\run_switch_test.cpython-311.pyc",
+        "sha256": "9B6C5DC679477486613DB50081FEA04241B5BC4E09B133CDD01A1602A940BEDE"
+      }
+    ]
+  },
+  {
+    "path": "tests/test_switching_tools.py",
+    "source": "deployment/rk3588/tests/test_switching_tools.py",
+    "archive": "backups/rk3588_history_20261124/tests/test_switching_tools.py",
+    "files": [
+      {
+        "file": "tests\\test_switching_tools.py",
+        "sha256": "8AF94EBBBDC388092A666AFD8DAEFD3C22A7F78E75A94C091DF4A8FA0B18DF8D"
+      }
+    ]
+  },
+  {
+    "path": "open_experiment_panel_live.cmd",
+    "source": "deployment/rk3588/open_experiment_panel_live.cmd",
+    "archive": "backups/rk3588_history_20261124/open_experiment_panel_live.cmd",
+    "files": [
+      {
+        "file": "open_experiment_panel_live.cmd",
+        "sha256": "9F794BEAD02CF04BA5FEB87370B58B3A75058254B56A8BAD71DF23D26042F7EA"
+      }
+    ]
+  },
+  {
+    "path": "open_experiment_panel.cmd",
+    "source": "deployment/rk3588/open_experiment_panel.cmd",
+    "archive": "backups/rk3588_history_20261124/open_experiment_panel.cmd",
+    "files": [
+      {
+        "file": "open_experiment_panel.cmd",
+        "sha256": "0CA93C6D44CFAB30345CC7AFF8EBBF1FA84F21B49DE1E8F1C9ED9978D9E60175"
+      }
+    ]
+  },
+  {
+    "path": "uplink201_v1/control.py",
+    "source": "deployment/rk3588/uplink201_v1/control.py",
+    "archive": "backups/rk3588_history_20261124/uplink201_v1/control.py",
+    "files": [
+      {
+        "file": "uplink201_v1\\control.py",
+        "sha256": "4F4861141228702669B07FF45A59202B55EABDC924C5F1CFF86532340F4A0147"
+      }
+    ]
+  },
+  {
+    "path": "uplink201_v1/preflight.py",
+    "source": "deployment/rk3588/uplink201_v1/preflight.py",
+    "archive": "backups/rk3588_history_20261124/uplink201_v1/preflight.py",
+    "files": [
+      {
+        "file": "uplink201_v1\\preflight.py",
+        "sha256": "BBAF298C4F581055A8781900C6A14A8E1A6F1FD37AF1484524134CB82A9A749D"
+      }
+    ]
+  },
+  {
+    "path": "uplink201_v1/progress.py",
+    "source": "deployment/rk3588/uplink201_v1/progress.py",
+    "archive": "backups/rk3588_history_20261124/uplink201_v1/progress.py",
+    "files": [
+      {
+        "file": "uplink201_v1\\progress.py",
+        "sha256": "5BDC6FEB930C8747FDD0A45A61D7987A6ABA34E518B820067CA49B27737B0B24"
+      }
+    ]
+  },
+  {
+    "path": "uplink201_v1/README.md",
+    "source": "deployment/rk3588/uplink201_v1/README.md",
+    "archive": "backups/rk3588_history_20261124/uplink201_v1/README.md",
+    "files": [
+      {
+        "file": "uplink201_v1\\README.md",
+        "sha256": "05581DC05327F98F8275905779E3121AEE54B8272E4F113CBD599713F4284606"
+      }
+    ]
+  },
+  {
+    "path": "uplink201_v1/run_local.ps1",
+    "source": "deployment/rk3588/uplink201_v1/run_local.ps1",
+    "archive": "backups/rk3588_history_20261124/uplink201_v1/run_local.ps1",
+    "files": [
+      {
+        "file": "uplink201_v1\\run_local.ps1",
+        "sha256": "3F74209D9E60E5ACAAE1D6A37DA152875CDB35E6A6F7CD86D58458F92625C445"
+      }
+    ]
+  },
+  {
+    "path": "uplink201_v1/test_parallel.py",
+    "source": "deployment/rk3588/uplink201_v1/test_parallel.py",
+    "archive": "backups/rk3588_history_20261124/uplink201_v1/test_parallel.py",
+    "files": [
+      {
+        "file": "uplink201_v1\\test_parallel.py",
+        "sha256": "D28C4488396B6666AE45D945600AFB98A430A7ED50E3B51BD236E7B2CBD8E2A5"
+      }
+    ]
+  },
+  {
+    "path": "uplink201_v1/verify.py",
+    "source": "deployment/rk3588/uplink201_v1/verify.py",
+    "archive": "backups/rk3588_history_20261124/uplink201_v1/verify.py",
+    "files": [
+      {
+        "file": "uplink201_v1\\verify.py",
+        "sha256": "5B3DB2F7043AC22A4E40C94A11CDD3144FA911B7C03AD0BE3F8BF59BC4F0A679"
+      }
+    ]
+  }
+]

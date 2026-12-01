@@ -1,0 +1,50 @@
+{
+  "organized_on": "2026-10-24",
+  "local_only": true,
+  "remote_changes": false,
+  "purpose": "Local manual dual-board handover documentation and exact source copies",
+  "copied_files": [
+    {
+      "original": "deployment/rk3588/network_lab.py",
+      "copy": "代码/network_lab.py",
+      "sha256": "18a32163e1da3c57adf84761fb009bee4794c62901b79b5d8ad113182f38e6ff",
+      "bytes": 12344
+    },
+    {
+      "original": "deployment/rk3588/overlay_route.py",
+      "copy": "代码/overlay_route.py",
+      "sha256": "83603e1f3063a2a4e26634db9f33366dd6427d497bff48cc8fc58738440fcd8e",
+      "bytes": 5628
+    },
+    {
+      "original": "deployment/rk3588/collect_final_state.py",
+      "copy": "代码/collect_final_state.py",
+      "sha256": "25e367e77e480645daa274dab30a8bab94b8092c3dccd1dbb9748654804d165f",
+      "bytes": 1711
+    },
+    {
+      "original": "deployment/rk3588/switching_experiment/common.py",
+      "copy": "代码/switching_experiment/common.py",
+      "sha256": "b79e94edd5af8503ce57f57c5b39d40b6f2ed80539a753acac40329c0f660f84",
+      "bytes": 1062
+    },
+    {
+      "original": "deployment/rk3588/switching_experiment/link_control.py",
+      "copy": "代码/switching_experiment/link_control.py",
+      "sha256": "c3a48076dea3fe83b5af4e9f50c839a68fc5533f3fa0f43fed94b34836107c4a",
+      "bytes": 1518
+    },
+    {
+      "original": "deployment/rk3588/switching_experiment/ping_test.py",
+      "copy": "代码/switching_experiment/ping_test.py",
+      "sha256": "a549489ff6c924ccbd52ce3222d5a654e4ee73aa2d0163d2dbb127883aa4566c",
+      "bytes": 4678
+    },
+    {
+      "original": "deployment/rk3588/switching_experiment/capture_ping.py",
+      "copy": "代码/switching_experiment/capture_ping.py",
+      "sha256": "46823f94fe6e45a7fec71b4b50ae72d1f15ca2cb78ea60b76ede95bdc0858e2f",
+      "bytes": 1934
+    }
+  ]
+}

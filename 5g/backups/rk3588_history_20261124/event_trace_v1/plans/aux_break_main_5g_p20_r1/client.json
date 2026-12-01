@@ -1,0 +1,56 @@
+{
+  "label": "aux_break_main_5g_p20_r1",
+  "session": "0cfb0184d4e84ca98ca89fce15685a8a",
+  "role_id": 0,
+  "channels": [
+    {
+      "local": [
+        "10.0.0.4",
+        35924
+      ],
+      "remote": [
+        "10.0.0.2",
+        35924
+      ],
+      "interface": "wg0"
+    },
+    {
+      "local": [
+        "192.168.1.206",
+        35924
+      ],
+      "remote": [
+        "192.168.1.204",
+        35924
+      ],
+      "interface": "eth1"
+    }
+  ],
+  "period_ms": 20,
+  "timeout_ms": 180,
+  "qualify_ms": 500,
+  "warmup_s": 3,
+  "startup_grace_s": 7,
+  "duration_s": 18,
+  "drain_s": 2,
+  "initial_path": 0,
+  "bitrate_bps": 250000,
+  "payload_bytes": 1000,
+  "fixed_path": false,
+  "adaptive_heartbeat": true,
+  "fault_targets_current_active": false,
+  "idle_windows": [],
+  "faults": [
+    {
+      "at_s": 8,
+      "path": 1,
+      "duration_s": 5
+    }
+  ],
+  "trace_scenario": "AUX_BREAK",
+  "trace_role": "client",
+  "trace_case": "aux_break_main_5g_p20_r1",
+  "trace_main_path": 0,
+  "trace_target_path": 1,
+  "trace_session_seed": "0cfb0184d4e84ca98ca89fce15685a8a"
+}

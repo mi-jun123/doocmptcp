@@ -1,0 +1,489 @@
+{
+  "date": "2026-11-26",
+  "source_base": "deployment/rk3588",
+  "archive_base": "backups/rk3588_history_20261126",
+  "files_verified": 77,
+  "entries": [
+    {
+      "source": "deployment/rk3588/ack_switch_v2/analyze.py",
+      "archive": "backups/rk3588_history_20261126/ack_switch_v2/analyze.py",
+      "bytes": 8910,
+      "sha256": "9d6a8708ec68a022e6d7a06e2510d05a40c5ecf42b5a5a02d919e0bf6e0544c0"
+    },
+    {
+      "source": "deployment/rk3588/ack_switch_v2/capture_v2.py",
+      "archive": "backups/rk3588_history_20261126/ack_switch_v2/capture_v2.py",
+      "bytes": 1959,
+      "sha256": "27e804fd84a82638f2cd69ffc801062bcf3768f82f735fe7981240507df2062d"
+    },
+    {
+      "source": "deployment/rk3588/ack_switch_v2/compare.py",
+      "archive": "backups/rk3588_history_20261126/ack_switch_v2/compare.py",
+      "bytes": 12192,
+      "sha256": "cbc4833d9f217f4ea037deba088282042db30d2eec54c3e49ca23d40e6e1465e"
+    },
+    {
+      "source": "deployment/rk3588/ack_switch_v2/diagnose.py",
+      "archive": "backups/rk3588_history_20261126/ack_switch_v2/diagnose.py",
+      "bytes": 2075,
+      "sha256": "31dec14f130f120646389c6e15d0bc6bb94e3e99375a4a82438a4cd29e72f92d"
+    },
+    {
+      "source": "deployment/rk3588/ack_switch_v2/endpoint.py",
+      "archive": "backups/rk3588_history_20261126/ack_switch_v2/endpoint.py",
+      "bytes": 15443,
+      "sha256": "d74291190cf29902ef6e1b451476c5b63352b2d62952e5daf2ee153fb06a34ca"
+    },
+    {
+      "source": "deployment/rk3588/ack_switch_v2/protocol.py",
+      "archive": "backups/rk3588_history_20261126/ack_switch_v2/protocol.py",
+      "bytes": 2576,
+      "sha256": "b89edecc8c45b1aaffd7bf9174ad63ee07782c0f80dba79639bd0896d19bb9fb"
+    },
+    {
+      "source": "deployment/rk3588/ack_switch_v2/README.md",
+      "archive": "backups/rk3588_history_20261126/ack_switch_v2/README.md",
+      "bytes": 5927,
+      "sha256": "2ce68a5ecb80b6e4b0e1ddaae5cb5240a0796fc80e9e399ec100bb701d3df9a0"
+    },
+    {
+      "source": "deployment/rk3588/ack_switch_v2/remote.py",
+      "archive": "backups/rk3588_history_20261126/ack_switch_v2/remote.py",
+      "bytes": 6686,
+      "sha256": "9837cfd6aec5eb3119511cfee56a7127dc88f977cf1c62f89e8e66f96b653b7c"
+    },
+    {
+      "source": "deployment/rk3588/ack_switch_v2/report.py",
+      "archive": "backups/rk3588_history_20261126/ack_switch_v2/report.py",
+      "bytes": 6911,
+      "sha256": "e75313a3e448b9988c1046050ca83456b1f2762e5beb701d894d9435238a093f"
+    },
+    {
+      "source": "deployment/rk3588/ack_switch_v2/run_local.ps1",
+      "archive": "backups/rk3588_history_20261126/ack_switch_v2/run_local.ps1",
+      "bytes": 1542,
+      "sha256": "62f663e0f18c42cd282b6285fa24dba9f1b9d8ef2b74fb08ff51d076a6d1ad79"
+    },
+    {
+      "source": "deployment/rk3588/ack_switch_v2/test_v2.py",
+      "archive": "backups/rk3588_history_20261126/ack_switch_v2/test_v2.py",
+      "bytes": 8230,
+      "sha256": "0a541368f3416112409bd4c1a2bbcf0c9b2e6ab21b4105cd2f792282e34b67c3"
+    },
+    {
+      "source": "deployment/rk3588/analyze_handover.py",
+      "archive": "backups/rk3588_history_20261126/analyze_handover.py",
+      "bytes": 8898,
+      "sha256": "5190fd1cd715d43b673d544e6ca97ba9827ac3b9e0e3431a9e971c8b7fa8a2e5"
+    },
+    {
+      "source": "deployment/rk3588/analyze_run.py",
+      "archive": "backups/rk3588_history_20261126/analyze_run.py",
+      "bytes": 8180,
+      "sha256": "d3bbd69b3351df43be5b515f7c42bc3a9ef626860ede47860280092655e0780a"
+    },
+    {
+      "source": "deployment/rk3588/board.json",
+      "archive": "backups/rk3588_history_20261126/board.json",
+      "bytes": 1124,
+      "sha256": "a20c995f7a0c38812ab57862c4451ba0a9801ed564cbec6eab7337611f791910"
+    },
+    {
+      "source": "deployment/rk3588/capture_headers.py",
+      "archive": "backups/rk3588_history_20261126/capture_headers.py",
+      "bytes": 1936,
+      "sha256": "02d80d3eeb5075b6fd7f64a194523a63454b62a36d0a4d677dd06ec6287fdf6c"
+    },
+    {
+      "source": "deployment/rk3588/cellular_diagnostics/ssh_readonly.py",
+      "archive": "backups/rk3588_history_20261126/cellular_diagnostics/ssh_readonly.py",
+      "bytes": 2776,
+      "sha256": "9f67383cc52e16e221661c90caaf524b4492908c58e46ee31bdfab29b4a3ca88"
+    },
+    {
+      "source": "deployment/rk3588/collect_final_state.py",
+      "archive": "backups/rk3588_history_20261126/collect_final_state.py",
+      "bytes": 1711,
+      "sha256": "25e367e77e480645daa274dab30a8bab94b8092c3dccd1dbb9748654804d165f"
+    },
+    {
+      "source": "deployment/rk3588/event_trace_201_v1/board_run.py",
+      "archive": "backups/rk3588_history_20261126/event_trace_201_v1/board_run.py",
+      "bytes": 7138,
+      "sha256": "96a5858fa5cfe0af4c9545647b3581739b707443175d426dc5f812054e0e67f9"
+    },
+    {
+      "source": "deployment/rk3588/event_trace_201_v1/cellular_data_check.py",
+      "archive": "backups/rk3588_history_20261126/event_trace_201_v1/cellular_data_check.py",
+      "bytes": 5610,
+      "sha256": "a16d4d604948f92bc70e00b2c923b2bd80946bdac2fed7bf570c56ba0cbdcc66"
+    },
+    {
+      "source": "deployment/rk3588/event_trace_201_v1/compare_201_exit.py",
+      "archive": "backups/rk3588_history_20261126/event_trace_201_v1/compare_201_exit.py",
+      "bytes": 2858,
+      "sha256": "2a5010308d1dc0b770ea6cdc7e871fae07154bf72ac87dfd595dba84c5640f78"
+    },
+    {
+      "source": "deployment/rk3588/event_trace_201_v1/deploy_only.py",
+      "archive": "backups/rk3588_history_20261126/event_trace_201_v1/deploy_only.py",
+      "bytes": 8234,
+      "sha256": "4c780ac9a319cece153fa995f8cc78138b18b0c3b7070c0c1f7f8b20c2f0faab"
+    },
+    {
+      "source": "deployment/rk3588/event_trace_201_v1/diagnose.py",
+      "archive": "backups/rk3588_history_20261126/event_trace_201_v1/diagnose.py",
+      "bytes": 2136,
+      "sha256": "3743c3b6ed0a3157a8cf68c7ccbd56beb5fc40ee40d9aa6aa98ec9fb5f216c3b"
+    },
+    {
+      "source": "deployment/rk3588/event_trace_201_v1/extract_events.py",
+      "archive": "backups/rk3588_history_20261126/event_trace_201_v1/extract_events.py",
+      "bytes": 10796,
+      "sha256": "878fdb893f63fcc1c0407a0abd9162c69253c11095ebb31519b8c59b67e19f3f"
+    },
+    {
+      "source": "deployment/rk3588/event_trace_201_v1/handover_report.py",
+      "archive": "backups/rk3588_history_20261126/event_trace_201_v1/handover_report.py",
+      "bytes": 13048,
+      "sha256": "94623b1e0d49b54825b71a3abae151fe892680639bf234d98602bef481ff679f"
+    },
+    {
+      "source": "deployment/rk3588/event_trace_201_v1/inspect_cellular_logs.py",
+      "archive": "backups/rk3588_history_20261126/event_trace_201_v1/inspect_cellular_logs.py",
+      "bytes": 3421,
+      "sha256": "0bfc8acadca7420d33f54b8c130addb3f9bae74ccef404a1d156afa23b80a432"
+    },
+    {
+      "source": "deployment/rk3588/event_trace_201_v1/modem_readonly.py",
+      "archive": "backups/rk3588_history_20261126/event_trace_201_v1/modem_readonly.py",
+      "bytes": 1904,
+      "sha256": "e9c206de603768f90427acd4e41f57e597e42ce6a547987a32b15daa539d88d4"
+    },
+    {
+      "source": "deployment/rk3588/event_trace_201_v1/original_v2/endpoint.py",
+      "archive": "backups/rk3588_history_20261126/event_trace_201_v1/original_v2/endpoint.py",
+      "bytes": 15443,
+      "sha256": "d74291190cf29902ef6e1b451476c5b63352b2d62952e5daf2ee153fb06a34ca"
+    },
+    {
+      "source": "deployment/rk3588/event_trace_201_v1/original_v2/protocol.py",
+      "archive": "backups/rk3588_history_20261126/event_trace_201_v1/original_v2/protocol.py",
+      "bytes": 2576,
+      "sha256": "b89edecc8c45b1aaffd7bf9174ad63ee07782c0f80dba79639bd0896d19bb9fb"
+    },
+    {
+      "source": "deployment/rk3588/event_trace_201_v1/original_v2/reference.json",
+      "archive": "backups/rk3588_history_20261126/event_trace_201_v1/original_v2/reference.json",
+      "bytes": 363,
+      "sha256": "c067c2eb499a6274bd3f9e0c8d53940b6acfdd69fdb1cd41da7b1f7956322c7c"
+    },
+    {
+      "source": "deployment/rk3588/event_trace_201_v1/plans/index.json",
+      "archive": "backups/rk3588_history_20261126/event_trace_201_v1/plans/index.json",
+      "bytes": 269,
+      "sha256": "34e3a543f3feab907cff5af081076c257babe07dbacb1a47cee3a95c10bbba6a"
+    },
+    {
+      "source": "deployment/rk3588/event_trace_201_v1/plans/main_break_main_5g_p20_r1/client.json",
+      "archive": "backups/rk3588_history_20261126/event_trace_201_v1/plans/main_break_main_5g_p20_r1/client.json",
+      "bytes": 1183,
+      "sha256": "3e0f1ad6eff7ae4528762d5863be6411d4b5524089690d84cfa467296c27eae5"
+    },
+    {
+      "source": "deployment/rk3588/event_trace_201_v1/plans/main_break_main_5g_p20_r1/peer.json",
+      "archive": "backups/rk3588_history_20261126/event_trace_201_v1/plans/main_break_main_5g_p20_r1/peer.json",
+      "bytes": 1142,
+      "sha256": "52da4eaf8743ac33fe475c8b4527c92163c27e7d744cc04b3e4d291446c6f7e6"
+    },
+    {
+      "source": "deployment/rk3588/event_trace_201_v1/preflight.py",
+      "archive": "backups/rk3588_history_20261126/event_trace_201_v1/preflight.py",
+      "bytes": 3680,
+      "sha256": "2fc9ffe7cac136286bdbebe72a735e5d0cef48ddd76eb7ea99c9a3047307c2cd"
+    },
+    {
+      "source": "deployment/rk3588/event_trace_201_v1/radio_udp_probe.py",
+      "archive": "backups/rk3588_history_20261126/event_trace_201_v1/radio_udp_probe.py",
+      "bytes": 4979,
+      "sha256": "089d45866b3596d79499b081968893f5cc98d9721a90f90f14a3678aec54396a"
+    },
+    {
+      "source": "deployment/rk3588/event_trace_201_v1/README.md",
+      "archive": "backups/rk3588_history_20261126/event_trace_201_v1/README.md",
+      "bytes": 3327,
+      "sha256": "5f339c81ebb5c2277743e25fed32d3c00ba540f4eaf2ded98562c6d2aff1f07b"
+    },
+    {
+      "source": "deployment/rk3588/event_trace_201_v1/run_handover.py",
+      "archive": "backups/rk3588_history_20261126/event_trace_201_v1/run_handover.py",
+      "bytes": 4457,
+      "sha256": "d6fd5f0990ee364c1650c6619fd4571a65f939b40794907120d21617a3feae4a"
+    },
+    {
+      "source": "deployment/rk3588/event_trace_201_v1/run_local.ps1",
+      "archive": "backups/rk3588_history_20261126/event_trace_201_v1/run_local.ps1",
+      "bytes": 2473,
+      "sha256": "4ded2630cac815d99375c78dfad2892aa93e3b7bd5facc686b30d06c5b503d5d"
+    },
+    {
+      "source": "deployment/rk3588/event_trace_201_v1/run_radio_smoke.py",
+      "archive": "backups/rk3588_history_20261126/event_trace_201_v1/run_radio_smoke.py",
+      "bytes": 8348,
+      "sha256": "ab58a9f10eac5a5251bb70a189636ca68588d3c9df5a3e81bb7bcb84a9500bfd"
+    },
+    {
+      "source": "deployment/rk3588/event_trace_201_v1/run_short.py",
+      "archive": "backups/rk3588_history_20261126/event_trace_201_v1/run_short.py",
+      "bytes": 11760,
+      "sha256": "9e1cd71dd9b640fbf95e96f3506be8b9096c1d6b34933815719c2bf96ccda7ea"
+    },
+    {
+      "source": "deployment/rk3588/event_trace_201_v1/source_origin.json",
+      "archive": "backups/rk3588_history_20261126/event_trace_201_v1/source_origin.json",
+      "bytes": 992,
+      "sha256": "930e5d2f7c004cf5590694dd63eb9d7ecb898891e214ba8520f29ae206c3e952"
+    },
+    {
+      "source": "deployment/rk3588/event_trace_201_v1/test_handover_report.py",
+      "archive": "backups/rk3588_history_20261126/event_trace_201_v1/test_handover_report.py",
+      "bytes": 3388,
+      "sha256": "eac6389f3accd270222b2d867c9dafbcb19e28538205004e954e76dc922b0787"
+    },
+    {
+      "source": "deployment/rk3588/event_trace_201_v1/verify_after.py",
+      "archive": "backups/rk3588_history_20261126/event_trace_201_v1/verify_after.py",
+      "bytes": 4241,
+      "sha256": "4b8c5d6abc12bbfba4aa957e79a93bb0646becd80914998137f6ac1bc25ddb36"
+    },
+    {
+      "source": "deployment/rk3588/export_checkpoint.py",
+      "archive": "backups/rk3588_history_20261126/export_checkpoint.py",
+      "bytes": 3761,
+      "sha256": "45f0985179a369f747e74f1bd1605abb85ccb616c0dd5c9b78223854c9b95b5f"
+    },
+    {
+      "source": "deployment/rk3588/inference.py",
+      "archive": "backups/rk3588_history_20261126/inference.py",
+      "bytes": 4014,
+      "sha256": "5d6a78818a8d32bd9c3fb6fda4ab2abec9e5d2849bd44ee1f7686d3622ebc6d2"
+    },
+    {
+      "source": "deployment/rk3588/inspect_observability.py",
+      "archive": "backups/rk3588_history_20261126/inspect_observability.py",
+      "bytes": 4507,
+      "sha256": "84bbc0ac885df35b43c44b200aca4e424f1b98dff8d244c8bde90df545b0863b"
+    },
+    {
+      "source": "deployment/rk3588/joint10m/analyze_joint.py",
+      "archive": "backups/rk3588_history_20261126/joint10m/analyze_joint.py",
+      "bytes": 29858,
+      "sha256": "3de34357ef8e393206a0d74eee852d7e744d3d8ab7df9ee55953ce06448b6e3e"
+    },
+    {
+      "source": "deployment/rk3588/joint10m/cellular_worker.py",
+      "archive": "backups/rk3588_history_20261126/joint10m/cellular_worker.py",
+      "bytes": 5946,
+      "sha256": "fde5e674c5aefe6dab35f342a6e4214f7758edc31d5fc781a8a8e912395284fe"
+    },
+    {
+      "source": "deployment/rk3588/joint10m/https_supplement.py",
+      "archive": "backups/rk3588_history_20261126/joint10m/https_supplement.py",
+      "bytes": 3755,
+      "sha256": "cdcabff77fbe4abef041777b6b54c97418747c8cf098356e243a74d238054053"
+    },
+    {
+      "source": "deployment/rk3588/joint10m/live_status.py",
+      "archive": "backups/rk3588_history_20261126/joint10m/live_status.py",
+      "bytes": 3347,
+      "sha256": "1fbed58af300b641a323efec673ede1f0132893ac5fbfd327fbe1d9a2682f714"
+    },
+    {
+      "source": "deployment/rk3588/joint10m/radio_worker.py",
+      "archive": "backups/rk3588_history_20261126/joint10m/radio_worker.py",
+      "bytes": 9131,
+      "sha256": "9310f233fab8a6a25974b120cc35dde6a90601f8a1eff25c149100a4b58b521c"
+    },
+    {
+      "source": "deployment/rk3588/joint10m/README.md",
+      "archive": "backups/rk3588_history_20261126/joint10m/README.md",
+      "bytes": 4014,
+      "sha256": "c96b4937d542af4f617dea3722021de84e52326f65bf6d00d296f104115d9b65"
+    },
+    {
+      "source": "deployment/rk3588/joint10m/regenerate_visuals.py",
+      "archive": "backups/rk3588_history_20261126/joint10m/regenerate_visuals.py",
+      "bytes": 2334,
+      "sha256": "49b8314fc015199d9e6db47945712381b0cd64f2ff686767f372c4127965f2c1"
+    },
+    {
+      "source": "deployment/rk3588/joint10m/rf_collect.py",
+      "archive": "backups/rk3588_history_20261126/joint10m/rf_collect.py",
+      "bytes": 2412,
+      "sha256": "4143e763eca4d3a77031b191189e2810f9f09e4a60dfc023340d96f7cd582b0e"
+    },
+    {
+      "source": "deployment/rk3588/joint10m/run_joint.py",
+      "archive": "backups/rk3588_history_20261126/joint10m/run_joint.py",
+      "bytes": 12092,
+      "sha256": "f4e0488eada16c7892c94ac65675eba9d8c159d038dcd3692ca280ba6b97763f"
+    },
+    {
+      "source": "deployment/rk3588/joint10m/run_local.ps1",
+      "archive": "backups/rk3588_history_20261126/joint10m/run_local.ps1",
+      "bytes": 1126,
+      "sha256": "bb6b289ce6ab13db3f4e9d985cc61dce99fed07703492e879cbbc716642b8dca"
+    },
+    {
+      "source": "deployment/rk3588/joint10m/test_analysis.py",
+      "archive": "backups/rk3588_history_20261126/joint10m/test_analysis.py",
+      "bytes": 1946,
+      "sha256": "28e390703be67cb1f0220b879859fece282024d1f9571a1fd73585d82cd3aeb8"
+    },
+    {
+      "source": "deployment/rk3588/models/legacy_online.json",
+      "archive": "backups/rk3588_history_20261126/models/legacy_online.json",
+      "bytes": 604,
+      "sha256": "3e400f225e1bb2834fa17094a4951e0cb0792157aae099c01fab112f842baa0c"
+    },
+    {
+      "source": "deployment/rk3588/models/legacy_online.npz",
+      "archive": "backups/rk3588_history_20261126/models/legacy_online.npz",
+      "bytes": 331814,
+      "sha256": "bbe51a18116395f10a1f0396d95c9271b8862c540e8a999ad0e15c3b54124eeb"
+    },
+    {
+      "source": "deployment/rk3588/network_lab.py",
+      "archive": "backups/rk3588_history_20261126/network_lab.py",
+      "bytes": 12344,
+      "sha256": "18a32163e1da3c57adf84761fb009bee4794c62901b79b5d8ad113182f38e6ff"
+    },
+    {
+      "source": "deployment/rk3588/observe_radio.py",
+      "archive": "backups/rk3588_history_20261126/observe_radio.py",
+      "bytes": 1532,
+      "sha256": "b477e910443442a1256e244c2549c1a9dca8a4714ff4ed40f246cba17c743993"
+    },
+    {
+      "source": "deployment/rk3588/overlay_route.py",
+      "archive": "backups/rk3588_history_20261126/overlay_route.py",
+      "bytes": 5628,
+      "sha256": "83603e1f3063a2a4e26634db9f33366dd6427d497bff48cc8fc58738440fcd8e"
+    },
+    {
+      "source": "deployment/rk3588/query_modem.py",
+      "archive": "backups/rk3588_history_20261126/query_modem.py",
+      "bytes": 3850,
+      "sha256": "30723568ba22ea55e6de1647943921a17f05218f290c696d17aa78844448f1bd"
+    },
+    {
+      "source": "deployment/rk3588/radio_health_check.py",
+      "archive": "backups/rk3588_history_20261126/radio_health_check.py",
+      "bytes": 6721,
+      "sha256": "780dabb50f1baaa9f3eb8b21a01eea0ae0e80f20df18c3fb268b5f1b848b04c9"
+    },
+    {
+      "source": "deployment/rk3588/REMOTE_README.md",
+      "archive": "backups/rk3588_history_20261126/REMOTE_README.md",
+      "bytes": 1473,
+      "sha256": "98e612150ab6b2ebf170cf508f42da13732333f1037e10524d32c42d940208db"
+    },
+    {
+      "source": "deployment/rk3588/run_experiment.py",
+      "archive": "backups/rk3588_history_20261126/run_experiment.py",
+      "bytes": 10788,
+      "sha256": "e78491ea36e9a17954e786299ebf469bb6aa2d2d65343ba1f43983e1d0c25d95"
+    },
+    {
+      "source": "deployment/rk3588/run_with_local_credentials.ps1",
+      "archive": "backups/rk3588_history_20261126/run_with_local_credentials.ps1",
+      "bytes": 1345,
+      "sha256": "2bfdb62adf6d7df61d1fcca646b76fbd5a6ee078818b736480d199a398b183ef"
+    },
+    {
+      "source": "deployment/rk3588/tc04_v3/diagnose.py",
+      "archive": "backups/rk3588_history_20261126/tc04_v3/diagnose.py",
+      "bytes": 811,
+      "sha256": "de4d9069f685c03021b6d24b4584ccb9d34c9d6d4d687d608107603ac135e36d"
+    },
+    {
+      "source": "deployment/rk3588/tc04_v3/README.md",
+      "archive": "backups/rk3588_history_20261126/tc04_v3/README.md",
+      "bytes": 8191,
+      "sha256": "25c8f7f394cb7ddaa58b979d39ac18f9e12ced1e761bde1df28882a4e3874470"
+    },
+    {
+      "source": "deployment/rk3588/tc04_v3/run_local.ps1",
+      "archive": "backups/rk3588_history_20261126/tc04_v3/run_local.ps1",
+      "bytes": 1470,
+      "sha256": "db33a4f59a7c45c1ba37b9a0238a741b4d99c58dda503e905e427a31843bf2e1"
+    },
+    {
+      "source": "deployment/rk3588/tc04_v3/verify_final.py",
+      "archive": "backups/rk3588_history_20261126/tc04_v3/verify_final.py",
+      "bytes": 4357,
+      "sha256": "e8bc5554b974b1ba06948d8e3f7aab60eed37858d834cac41ccb009e86c10290"
+    },
+    {
+      "source": "deployment/rk3588/tests/test_handover.py",
+      "archive": "backups/rk3588_history_20261126/tests/test_handover.py",
+      "bytes": 5767,
+      "sha256": "5db8d87482fe80b470250442f0da51892078b7b8eb8f40e3a9aa498cd580856b"
+    },
+    {
+      "source": "deployment/rk3588/tests/test_runtime.py",
+      "archive": "backups/rk3588_history_20261126/tests/test_runtime.py",
+      "bytes": 3686,
+      "sha256": "576b19d7a6ec225ed456f02d53e92f35193cb3ad00589c010b0ca010302e3848"
+    },
+    {
+      "source": "deployment/rk3588/udp_probe.py",
+      "archive": "backups/rk3588_history_20261126/udp_probe.py",
+      "bytes": 4979,
+      "sha256": "089d45866b3596d79499b081968893f5cc98d9721a90f90f14a3678aec54396a"
+    },
+    {
+      "source": "deployment/rk3588/wg_onboarding/analyze_201_monitor.py",
+      "archive": "backups/rk3588_history_20261126/wg_onboarding/analyze_201_monitor.py",
+      "bytes": 8006,
+      "sha256": "242c9a4ef290817386bea020da604a42bdabfcd3a73470b27cd7c74952225608"
+    },
+    {
+      "source": "deployment/rk3588/wg_onboarding/monitor_201_remote.py",
+      "archive": "backups/rk3588_history_20261126/wg_onboarding/monitor_201_remote.py",
+      "bytes": 3118,
+      "sha256": "617a24e205b0ed562b77204ffe18df6015019263fedd23cc8328f7bd21bbd7dd"
+    },
+    {
+      "source": "deployment/rk3588/wg_onboarding/monitor_201.py",
+      "archive": "backups/rk3588_history_20261126/wg_onboarding/monitor_201.py",
+      "bytes": 2405,
+      "sha256": "2698f7a7a33a129e2e10cae25f7fc00798de59af1c2975c1934ff887148d8daa"
+    },
+    {
+      "source": "deployment/rk3588/wg_onboarding/ssh_step.py",
+      "archive": "backups/rk3588_history_20261126/wg_onboarding/ssh_step.py",
+      "bytes": 4769,
+      "sha256": "9afc4cfb20313b5958548b8c3a7f6735b5ca8afd9f6600d2b50bdd924e29fb21"
+    }
+  ],
+  "cache_files_removed": [
+    "event_trace_201_v1/__pycache__/remote201.cpython-311.pyc",
+    "tc04_air_v1/__pycache__/test_air.cpython-311.pyc",
+    "tc04_flight_v1/__pycache__/access.cpython-311.pyc",
+    "tc04_flight_v1/__pycache__/air.cpython-311.pyc",
+    "tc04_flight_v1/__pycache__/board_agent.cpython-311.pyc",
+    "tc04_flight_v1/__pycache__/capture.cpython-311.pyc",
+    "tc04_flight_v1/__pycache__/endpoint.cpython-311.pyc",
+    "tc04_flight_v1/__pycache__/flight_tools.cpython-311.pyc",
+    "tc04_flight_v1/__pycache__/health_v2.cpython-311.pyc",
+    "tc04_flight_v1/__pycache__/natural.cpython-311.pyc",
+    "tc04_flight_v1/__pycache__/report.cpython-311.pyc",
+    "tc04_flight_v1/__pycache__/test_flight.cpython-311.pyc",
+    "tc04_flight_v1/__pycache__/wire.cpython-311.pyc",
+    "tc04_v3/__pycache__/report.cpython-312.pyc",
+    "__pycache__/inference.cpython-311.pyc",
+    "__pycache__/network_lab.cpython-311.pyc",
+    "__pycache__/overlay_route.cpython-311.pyc"
+  ]
+}

@@ -1,0 +1,23 @@
+[Unit]
+Description=RM520N-CN verified QMI networking service
+# Keep the staged repair dormant until the human approves activation.
+ConditionPathExists=/etc/rm520n205/activation-approved
+BindsTo=dev-rm520n\x2dqmi.device
+After=dev-rm520n\x2dqmi.device
+StartLimitIntervalSec=600
+StartLimitBurst=3
+JobTimeoutSec=90
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /usr/local/libexec/rm520n205-dial.py
+Restart=on-failure
+RestartSec=45
+TimeoutStopSec=20
+KillMode=control-group
+LogsDirectory=rm520n205
+LogsDirectoryMode=0700
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

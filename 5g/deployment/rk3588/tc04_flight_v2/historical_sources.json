@@ -1,0 +1,62 @@
+[
+  {
+    "name": "access.py",
+    "source": "deployment/rk3588/tc04_flight_v1/access.py",
+    "sha256": "ba457006d031350f8fb01123bad408ffd37193fbd8b48d71d10d2948cb84c5d1"
+  },
+  {
+    "name": "air.py",
+    "source": "deployment/rk3588/tc04_flight_v1/air.py",
+    "sha256": "f35979663a4717c177bf3db31f6fcc2fe4125bd85c8de184265b07e011355532"
+  },
+  {
+    "name": "board_agent.py",
+    "source": "deployment/rk3588/tc04_flight_v1/board_agent.py",
+    "sha256": "0e7062f8dcabe17734f7bb872dd1b0e24ca8a2bfcebafa67651dc84fb04d34c2"
+  },
+  {
+    "name": "capture.py",
+    "source": "deployment/rk3588/tc04_flight_v1/capture.py",
+    "sha256": "305fd0a8da6cdb911923a6b9ae038e817122bced497686c153784539e2c46d9a"
+  },
+  {
+    "name": "endpoint.py",
+    "source": "deployment/rk3588/tc04_flight_v1/endpoint.py",
+    "sha256": "96211b4cf2e0b70a303a5d99ad685483d15fef187f0e15ba963d637195280f40"
+  },
+  {
+    "name": "flight_tools.py",
+    "source": "deployment/rk3588/tc04_flight_v1/flight_tools.py",
+    "sha256": "f728e092bed9840725ec50119605f4290fcadaeb0a3381b0cfa655a44fd6f7bb"
+  },
+  {
+    "name": "flight_tools.ps1",
+    "source": "deployment/rk3588/tc04_flight_v1/flight_tools.ps1",
+    "sha256": "0abc38ce2a312efe166b865b0132e1b8afbd3cd057bec74fb97d63c75bd4cb88"
+  },
+  {
+    "name": "natural.py",
+    "source": "deployment/rk3588/tc04_flight_v1/natural.py",
+    "sha256": "8767ea0f8672b07a9d26bfd13ee07f5e4dfa9e2dbc47261a4e86e0386d12de72"
+  },
+  {
+    "name": "report.py",
+    "source": "deployment/rk3588/tc04_flight_v1/report.py",
+    "sha256": "198aa60efdb74e8e6264b09bd5cef281e772562f0c01057ad95541c77ba6d17f"
+  },
+  {
+    "name": "run_local.ps1",
+    "source": "deployment/rk3588/tc04_flight_v1/run_local.ps1",
+    "sha256": "6977058dfb36b7b1c0fd238642173af50085b1b74d65deb1db2499e682eb34a3"
+  },
+  {
+    "name": "wire.py",
+    "source": "deployment/rk3588/tc04_flight_v1/wire.py",
+    "sha256": "e060838230b94b0c20d4b67219f0db35fcc2766be9857fe80a27b7fc61f538bf"
+  },
+  {
+    "name": "health_v2.py",
+    "source": "deployment/rk3588/tc04_flight_v1/health_v2.py",
+    "sha256": "e7915e07e1e6a01b3a3913f2f3078ce3153fd369f50db9b08f1e504d21590e37"
+  }
+]

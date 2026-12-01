@@ -1,0 +1,9 @@
+{
+  "organized_on": "2026-10-24",
+  "copied_python_files": 7,
+  "sha256_all_match": true,
+  "all_copied_python_ast_parse": true,
+  "broken_local_links": [],
+  "remote_test_performed": false,
+  "note": "Only file integrity, Python parsing and documentation links were checked for this local organization; no new network-performance result."
+}

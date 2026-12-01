@@ -1,0 +1,13 @@
+{
+  "source_checkpoint": "DuelDDQN_N_step1200_round14_1751603066_05510.pth",
+  "source_sha256": "e84d74ab8d5768711e4148e27401469fc43b14174bd5dcdd9032327bd3a3f853",
+  "export_sha256": "bbe51a18116395f10a1f0396d95c9271b8862c540e8a999ad0e15c3b54124eeb",
+  "width": 256,
+  "state_dim": 54,
+  "action_dim": 9,
+  "dtype": "float32",
+  "selection_reason": "latest filename timestamp for deployment smoke; not best-model selection",
+  "normalization": "legacy54 order in r_env4.py; original defects retained",
+  "pytorch_numerical_parity_tested": false,
+  "valid_for_live_two_link_control": false
+}

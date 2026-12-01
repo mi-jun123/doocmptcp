@@ -1,0 +1,25 @@
+{
+  "case_name": "多模链路自主切换时延",
+  "run_id": null,
+  "purpose": "measurement",
+  "threshold_ms": 500,
+  "planned_probe_interval_ms": 10,
+  "stable_packet_count": 5,
+  "trajectory_id": null,
+  "planned_waypoints": [],
+  "planned_altitudes_m": [30, 60, 90],
+  "altitude_reference": null,
+  "nodes": {"tx": "206", "rx": "201"},
+  "timing_rules": {
+    "approved": false,
+    "reviewer": null,
+    "signed_at": null,
+    "decision_rule": "uncertainty_interval",
+    "tx_interval_tolerance_ms": null,
+    "max_stable_rx_gap_ms": null,
+    "altitude_tolerance_m": null,
+    "natural_criterion": null
+  },
+  "configuration_evidence_ids": [],
+  "notes": "仅日志设置；计划高度不是实测高度。签认及误差缺失时不得自动判合格。"
+}

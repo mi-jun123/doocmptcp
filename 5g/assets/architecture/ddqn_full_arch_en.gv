@@ -1,0 +1,46 @@
+// Complete DDQN Architecture Diagram
+digraph {
+	graph [bgcolor=black fontcolor=white layout=dot]
+	node [color=white fillcolor="#2E3440" shape=box style=filled]
+	edge [color=white]
+	RM [label="Replay Memory
+<s, a, r, s', done>" fillcolor="#3B4252" shape=cylinder]
+	Online_In [label="State Input
+State(s)" fillcolor="#4C566A" shape=oval]
+	Online_Hidden [label="Online Q-Net(θ)
+Feature Extraction / Hidden Layers" fillcolor="#434C5E"]
+	Online_Out [label="Action Value Output
+Q(s, a; θ)" fillcolor="#4C566A" shape=oval]
+	Target_In [label="State Input
+State(s')" fillcolor="#4C566A" shape=oval]
+	Target_Hidden [label="Target Q-Net(θ⁻)
+Feature Extraction / Hidden Layers" fillcolor="#434C5E"]
+	Target_Out [label="Target Value Output
+Q(s', a'; θ⁻)" fillcolor="#4C566A" shape=oval]
+	Action [label="Action Selection
+ε-Greedy Policy
+Select Action a" fillcolor="#434C5E"]
+	Env [label="Environment
+Outputs r, s', done" fillcolor="#434C5E"]
+	Loss [label="Loss Calculation
+Loss = (Q_target - Q_current)²" fillcolor="#434C5E"]
+	Optimize [label="Optimizer
+Update Online Q-Net Parameters θ" fillcolor="#434C5E"]
+	Sync [label="Parameter Sync
+θ⁻ ← θ (Periodic Copy)" fillcolor="#434C5E"]
+	RM -> Online_In [label="Sample Experience (s, a, r, s', done)"]
+	Online_In -> Online_Hidden
+	Online_Hidden -> Online_Out
+	Online_Out -> Action [label="Q(s, a; θ)"]
+	Action -> Env [label="Execute Action a"]
+	Env -> RM [label="Store Experience (s, a, r, s', done)"]
+	Env -> Target_In [label="Feedback s'"]
+	Target_In -> Target_Hidden
+	Target_Hidden -> Target_Out
+	Target_Out -> Loss [label="Q_target = r + γ·Q(s', argmax Q(s',a;θ); θ⁻)"]
+	Online_Out -> Loss [label="Q_current = Q(s, a; θ)"]
+	Loss -> Optimize
+	Optimize -> Online_Hidden [label="Backprop to Update θ"]
+	Online_Hidden -> Sync [label="Periodic Sync θ → θ⁻"]
+	Sync -> Target_Hidden
+}

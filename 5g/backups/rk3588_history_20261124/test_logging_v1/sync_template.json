@@ -1,0 +1,14 @@
+{
+  "node_id": null,
+  "clock_id": null,
+  "boot_id": null,
+  "reference_clock_id": null,
+  "valid_from_ns": null,
+  "valid_to_ns": null,
+  "offset_ns": null,
+  "max_error_ns": null,
+  "approved": false,
+  "reviewer": null,
+  "evidence_id": null,
+  "note": "reference_ns = local_ns + offset_ns；每节点分别填有效区间、同一参考钟及误差界。evidence_id必须指向sync_validation原始校验证据。"
+}

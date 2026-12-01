@@ -1,0 +1,49 @@
+// 完整DDQN架构图
+digraph {
+	graph [bgcolor=black fontcolor=white layout=dot]
+	node [color=white fillcolor="#2E3440" shape=box style=filled]
+	edge [color=white]
+	RM [label="Replay Memory
+<s, a, r, s', done>" fillcolor="#3B4252" shape=cylinder]
+	Online_In [label="状态输入
+State(s)" fillcolor="#4C566A" shape=oval]
+	Online_Hidden [label="在线Q网络
+Online Q-Net(θ)
+特征提取/隐藏层" fillcolor="#434C5E"]
+	Online_Out [label="动作价值输出
+Q(s, a; θ)" fillcolor="#4C566A" shape=oval]
+	Target_In [label="状态输入
+State(s')" fillcolor="#4C566A" shape=oval]
+	Target_Hidden [label="目标Q网络
+Target Q-Net(θ⁻)
+特征提取/隐藏层" fillcolor="#434C5E"]
+	Target_Out [label="目标价值输出
+Q(s', a'; θ⁻)" fillcolor="#4C566A" shape=oval]
+	Action [label="动作选择
+ε-贪心策略
+选动作a" fillcolor="#434C5E"]
+	Env [label="环境
+Environment
+输出r, s', done" fillcolor="#434C5E"]
+	Loss [label="损失计算
+Loss = (Q_target - Q_current)²" fillcolor="#434C5E"]
+	Optimize [label="优化器
+更新Online Q-Net参数θ" fillcolor="#434C5E"]
+	Sync [label="参数同步
+θ⁻ ← θ（定期拷贝）" fillcolor="#434C5E"]
+	RM -> Online_In [label="采样经验(s, a, r, s', done)"]
+	Online_In -> Online_Hidden
+	Online_Hidden -> Online_Out
+	Online_Out -> Action [label="Q(s, a; θ)"]
+	Action -> Env [label="执行动作a"]
+	Env -> RM [label="存储经验(s, a, r, s', done)"]
+	Env -> Target_In [label="反馈s'"]
+	Target_In -> Target_Hidden
+	Target_Hidden -> Target_Out
+	Target_Out -> Loss [label="Q_target = r + γ·Q(s', argmax Q(s',a;θ); θ⁻)"]
+	Online_Out -> Loss [label="Q_current = Q(s, a; θ)"]
+	Loss -> Optimize
+	Optimize -> Online_Hidden [label="反向传播更新θ"]
+	Online_Hidden -> Sync [label="周期同步θ → θ⁻"]
+	Sync -> Target_Hidden
+}

@@ -1,0 +1,16 @@
+{
+  "profile": "tx206_rx201_v1",
+  "source_directory": "deployment\\rk3588\\event_trace_v1",
+  "source_sha256": {
+    "board_run.py": "d346645cbc27fba5d38ab0bb1ac47913cc167e0b74f905a79fe8b699169c41c1",
+    "run_short.py": "e38b2545ffc7733b90d076129316df994e4a07e8549aad5de61a4b173d896d5e",
+    "run_handover.py": "b91b516b70e707a16aa6425d8df15d30ab71744f00e1bcdabdbaca0c2c368fa4",
+    "handover_report.py": "90735431da882f96d7bc8b0a09829091fa2bb276102d09abf066ea55af3d68ee",
+    "extract_events.py": "1e766c4c5513b7bb0e6058237c59a2192a23735d81650fa9964659dcb97a6914",
+    "verify_after.py": "d457489e5b57c89fe8ca322bfda2fbfd95b5dcc53893fd1dabbcb5b0ea19611e",
+    "test_handover_report.py": "c38583cc4b32715ccf6804f9da74847d2daf882f7ca3c506a88e5affe9b4f8be",
+    "deploy_only.py": "4f87e3827527ae8d076d8706ef3f107e670853dc2f0b10922c4b9a7dfddf66ba",
+    "remote201.py": "9837cfd6aec5eb3119511cfee56a7127dc88f977cf1c62f89e8e66f96b653b7c"
+  },
+  "original_core_modified": false
+}

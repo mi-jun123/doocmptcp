@@ -1,0 +1,55 @@
+{
+  "label": "main_break_main_radio_p10_r1",
+  "session": "ae828a388d2f4044927e4cd408eb5df2",
+  "role_id": 1,
+  "channels": [
+    {
+      "local": [
+        "10.0.0.2",
+        35924
+      ],
+      "remote": [
+        "10.0.0.4",
+        35924
+      ],
+      "interface": "wg0"
+    },
+    {
+      "local": [
+        "192.168.1.204",
+        35924
+      ],
+      "remote": [
+        "192.168.1.206",
+        35924
+      ],
+      "interface": "eth1"
+    }
+  ],
+  "period_ms": 10,
+  "timeout_ms": 180,
+  "qualify_ms": 500,
+  "warmup_s": 3,
+  "startup_grace_s": 7,
+  "duration_s": 18,
+  "drain_s": 2,
+  "initial_path": 1,
+  "bitrate_bps": 250000,
+  "payload_bytes": 1000,
+  "fixed_path": false,
+  "adaptive_heartbeat": true,
+  "fault_targets_current_active": false,
+  "idle_windows": [
+    [
+      0,
+      18
+    ]
+  ],
+  "faults": [],
+  "trace_scenario": "MAIN_BREAK",
+  "trace_role": "peer",
+  "trace_case": "main_break_main_radio_p10_r1",
+  "trace_main_path": 1,
+  "trace_target_path": 1,
+  "trace_session_seed": "ae828a388d2f4044927e4cd408eb5df2"
+}

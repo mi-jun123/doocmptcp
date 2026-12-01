@@ -1,0 +1,13 @@
+{
+  "version": "TC04-v3",
+  "rule": "same V2 confirmation-expiration AND target-qualified selection",
+  "legacy_unchanged": true,
+  "health_source": "deployment/rk3588/ack_switch_v2/protocol.py",
+  "health_sha256": "b89edecc8c45b1aaffd7bf9174ad63ee07782c0f80dba79639bd0896d19bb9fb",
+  "original_health_sha256": "b89edecc8c45b1aaffd7bf9174ad63ee07782c0f80dba79639bd0896d19bb9fb",
+  "default_timeout_ms": 450,
+  "default_clock_transport": "radio",
+  "clock_period_ms": 20,
+  "external_fields": null,
+  "model_sha256": null
+}

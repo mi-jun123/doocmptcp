@@ -1,0 +1,486 @@
+[
+  {
+    "source": "deployment/rk3588/tc03_v1_1",
+    "archive": "backups/tc03_history_20261124/tc03_v1_1",
+    "name": "tc03_v1_1",
+    "files": [
+      {
+        "file": "capture.py",
+        "sha256": "56EAA525EAD49CAA3FA106006EB4938354C18BAE54AD4330958C3999E67A1460"
+      },
+      {
+        "file": "common.py",
+        "sha256": "7F1A7F72609D066D7D2EC3BEC8EFF1990FA0F8486307C00CB9E90CF49667ED31"
+      },
+      {
+        "file": "config.example.json",
+        "sha256": "B3879A496484C7F61DF857351D87786CCF3FE1FBD40DED184B3B39D65B422946"
+      },
+      {
+        "file": "gateway.py",
+        "sha256": "A40411D0A0673CBEF72A4117647F8F8A4EB4B6CBE4B8B1AAF4E895FE4A012ADF"
+      },
+      {
+        "file": "guard.py",
+        "sha256": "D4367BDB836BCDF51E4B49A297EE6A7A614D69CD7685E2501354E493C47D3C0C"
+      },
+      {
+        "file": "inspect_boards.py",
+        "sha256": "797AF4B0294485E6BE8DF55A8DA03A1CF3C44908C34360D1E64FCE450FB8B25A"
+      },
+      {
+        "file": "manage.py",
+        "sha256": "2B3DF23167865C52EC6A642E6A380D17CB915C178EDA7BC8474875BE55E0B00C"
+      },
+      {
+        "file": "monitor.py",
+        "sha256": "02DB43509E774D4DDA79272014BED48826FB81B2C7FAC47DB4E8E3E21EEFADD4"
+      },
+      {
+        "file": "native_smoke.py",
+        "sha256": "AE59CDE186427D64C79712934583BA76F06FED9FE3796DFE8AB630AF892401F7"
+      },
+      {
+        "file": "native.py",
+        "sha256": "B05E93A7F4D2FADC3576A9CAAA213A1F9782AC9B3EDB0B2F45B6DB0A4632CA49"
+      },
+      {
+        "file": "path_lease.py",
+        "sha256": "A2808545277A5F02E6AC7A43197AA5E0EC7E95A51376C2BC872A2C74024D7CBC"
+      },
+      {
+        "file": "README.md",
+        "sha256": "D3652FA5FDE5F35BC29AB2A9F784CE7421B9244000E6E3FE1124C6D5F41C17BC"
+      },
+      {
+        "file": "receiver.py",
+        "sha256": "EA6AE1D0D6DF6D8F24B23BDC41E88CBAA02373910DD9D32D5E2183E31B37FCD4"
+      },
+      {
+        "file": "report.py",
+        "sha256": "94630B1C0B0538FAF80C6A58DF5087A77911746B7BFB9885E155625B9F72FFDA"
+      },
+      {
+        "file": "run_local.ps1",
+        "sha256": "82D37CBB20F696F1B52C64D7578CC8F8BE8792C52226E45939B0620F9379E003"
+      },
+      {
+        "file": "run_trial.ps1",
+        "sha256": "03F03264F817B96CBA0718EA6BD6D16BDAD7AD3B33E1C69A81B432473439BC8B"
+      },
+      {
+        "file": "sender.py",
+        "sha256": "B680B632B6A13B19E8BD8B6314C538A24E93572AD0DC553B97B1B82EA9E030C9"
+      },
+      {
+        "file": "tc03.py",
+        "sha256": "1C109B57130A004CB415AFBD9CAD55AC28FE3888484C755D3632F6636665F973"
+      },
+      {
+        "file": "test_fixes.py",
+        "sha256": "41FF3518DE7D639EE0B5DE1AD6FBE7F40C6B510D1777F7E5B3D788DBCE2690C2"
+      },
+      {
+        "file": "test_tc03.py",
+        "sha256": "08AF10157004C10432DF0B535B28CAB691C52EEF4C42CF18C648252D972496E4"
+      },
+      {
+        "file": "transition.py",
+        "sha256": "53758206B15A9D9C10A62026A8F162F21A1CB99C622EC4062F3737CC1A4CC60E"
+      }
+    ]
+  },
+  {
+    "source": "deployment/rk3588/tc03_v1_2",
+    "archive": "backups/tc03_history_20261124/tc03_v1_2",
+    "name": "tc03_v1_2",
+    "files": [
+      {
+        "file": "capture.py",
+        "sha256": "56EAA525EAD49CAA3FA106006EB4938354C18BAE54AD4330958C3999E67A1460"
+      },
+      {
+        "file": "closing.py",
+        "sha256": "4E10988521864490495B367AFB725838D20CD78900FD06952E5147870EF83D3E"
+      },
+      {
+        "file": "common.py",
+        "sha256": "AF0FC9D0862B6BC7ACCD70DBEBC6475BAA08C697335DC3B34BC058E87ED2E3C0"
+      },
+      {
+        "file": "config.example.json",
+        "sha256": "E198507A0C800E25199015D203645D44E14CB6875DE6833C5FCC57CDB850BF94"
+      },
+      {
+        "file": "gateway.py",
+        "sha256": "A40411D0A0673CBEF72A4117647F8F8A4EB4B6CBE4B8B1AAF4E895FE4A012ADF"
+      },
+      {
+        "file": "guard.py",
+        "sha256": "D4367BDB836BCDF51E4B49A297EE6A7A614D69CD7685E2501354E493C47D3C0C"
+      },
+      {
+        "file": "inspect_boards.py",
+        "sha256": "797AF4B0294485E6BE8DF55A8DA03A1CF3C44908C34360D1E64FCE450FB8B25A"
+      },
+      {
+        "file": "manage.py",
+        "sha256": "C91F73B6A83125C9A11EA78D58CC2BEC041F79EC7139B660B00DBF9DC2EFB958"
+      },
+      {
+        "file": "monitor.py",
+        "sha256": "02DB43509E774D4DDA79272014BED48826FB81B2C7FAC47DB4E8E3E21EEFADD4"
+      },
+      {
+        "file": "native_smoke.py",
+        "sha256": "AE59CDE186427D64C79712934583BA76F06FED9FE3796DFE8AB630AF892401F7"
+      },
+      {
+        "file": "native.py",
+        "sha256": "B05E93A7F4D2FADC3576A9CAAA213A1F9782AC9B3EDB0B2F45B6DB0A4632CA49"
+      },
+      {
+        "file": "path_lease.py",
+        "sha256": "A2808545277A5F02E6AC7A43197AA5E0EC7E95A51376C2BC872A2C74024D7CBC"
+      },
+      {
+        "file": "README.md",
+        "sha256": "F0FA4F37FBAACB71EE28BFD511FEE1F7FA828B2A19A16C8530ADCCAB1D805AC4"
+      },
+      {
+        "file": "receiver.py",
+        "sha256": "8B08C480B03F6D18832634225E3AA17C0B4C2BE378AA902EEB1B27C0CE08450A"
+      },
+      {
+        "file": "report.py",
+        "sha256": "94630B1C0B0538FAF80C6A58DF5087A77911746B7BFB9885E155625B9F72FFDA"
+      },
+      {
+        "file": "run_local.ps1",
+        "sha256": "82D37CBB20F696F1B52C64D7578CC8F8BE8792C52226E45939B0620F9379E003"
+      },
+      {
+        "file": "run_trial.ps1",
+        "sha256": "03F03264F817B96CBA0718EA6BD6D16BDAD7AD3B33E1C69A81B432473439BC8B"
+      },
+      {
+        "file": "sender.py",
+        "sha256": "665FCE9A04DD36D40939D5474A09CF20DB42A8D6FFD61FB5E18D2A108C3D0868"
+      },
+      {
+        "file": "tc03.py",
+        "sha256": "1C109B57130A004CB415AFBD9CAD55AC28FE3888484C755D3632F6636665F973"
+      },
+      {
+        "file": "test_closing.py",
+        "sha256": "2E2873B30AB4B96EC3B437F087B3AC18884B1FE6DF52640C5E419B24FC3C1FBF"
+      },
+      {
+        "file": "test_fixes.py",
+        "sha256": "41FF3518DE7D639EE0B5DE1AD6FBE7F40C6B510D1777F7E5B3D788DBCE2690C2"
+      },
+      {
+        "file": "test_tc03.py",
+        "sha256": "08AF10157004C10432DF0B535B28CAB691C52EEF4C42CF18C648252D972496E4"
+      },
+      {
+        "file": "transition.py",
+        "sha256": "53758206B15A9D9C10A62026A8F162F21A1CB99C622EC4062F3737CC1A4CC60E"
+      }
+    ]
+  },
+  {
+    "source": "deployment/rk3588/tc03_p1_v1",
+    "archive": "backups/tc03_history_20261124/tc03_p1_v1",
+    "name": "tc03_p1_v1",
+    "files": [
+      {
+        "file": "capture.py",
+        "sha256": "56EAA525EAD49CAA3FA106006EB4938354C18BAE54AD4330958C3999E67A1460"
+      },
+      {
+        "file": "cc_gate.py",
+        "sha256": "ACC103CD854D34E9DDDF6B58E4C10320B8F05821F2C58E47A21F2C6F9CFB0C4B"
+      },
+      {
+        "file": "closing.py",
+        "sha256": "4E10988521864490495B367AFB725838D20CD78900FD06952E5147870EF83D3E"
+      },
+      {
+        "file": "common.py",
+        "sha256": "988D46F4BCD12B28A661BB464757F20F4DE791E3B08A7A8DA7018E32AF7B0981"
+      },
+      {
+        "file": "config.example.json",
+        "sha256": "C536ECAB6C0C43F5BB3F68EBCA5B38FF90C117D54EB29F64F360269921A43678"
+      },
+      {
+        "file": "gateway.py",
+        "sha256": "A40411D0A0673CBEF72A4117647F8F8A4EB4B6CBE4B8B1AAF4E895FE4A012ADF"
+      },
+      {
+        "file": "guard.py",
+        "sha256": "D4367BDB836BCDF51E4B49A297EE6A7A614D69CD7685E2501354E493C47D3C0C"
+      },
+      {
+        "file": "inspect_boards.py",
+        "sha256": "168B908B43701C29E1566000B12AB81D316553A6175090B7E281EA650DE82DE1"
+      },
+      {
+        "file": "manage.py",
+        "sha256": "CCEA67E6B51ACE54987A67C0BBFAD709A8267536B1CDA4580476A9AA6963DEF3"
+      },
+      {
+        "file": "measurement.py",
+        "sha256": "C5B4EFF26E53ACE8D172BC6D2043A504AF0F76EC708CD132C7A4BDE81A04F799"
+      },
+      {
+        "file": "monitor.py",
+        "sha256": "02DB43509E774D4DDA79272014BED48826FB81B2C7FAC47DB4E8E3E21EEFADD4"
+      },
+      {
+        "file": "native_smoke.py",
+        "sha256": "AE59CDE186427D64C79712934583BA76F06FED9FE3796DFE8AB630AF892401F7"
+      },
+      {
+        "file": "native.py",
+        "sha256": "B05E93A7F4D2FADC3576A9CAAA213A1F9782AC9B3EDB0B2F45B6DB0A4632CA49"
+      },
+      {
+        "file": "path_lease.py",
+        "sha256": "A2808545277A5F02E6AC7A43197AA5E0EC7E95A51376C2BC872A2C74024D7CBC"
+      },
+      {
+        "file": "README.md",
+        "sha256": "A4D2538F9736372067C41EB0E8146AD610A7C74D455E5637DB419F534598601A"
+      },
+      {
+        "file": "receiver.py",
+        "sha256": "00296BF6E83B2BF81E5885B7A926FBDEE5DBB6DFF056F9C3CEF211A534D57ED1"
+      },
+      {
+        "file": "report.py",
+        "sha256": "7F68E886DBEFBE05B3294E608F3B5225FF2ACF27929B42010D7D3F0CB0C8988C"
+      },
+      {
+        "file": "run_local.ps1",
+        "sha256": "33F0B016065ADE191EC08DA5B4F9B82CCCF1DCE60399E12B78F4808B979DBD09"
+      },
+      {
+        "file": "run_trial.ps1",
+        "sha256": "0413883C8305B6A39AEAE7BE0CF42D2602C68BB85652D34621D821ACEB000E60"
+      },
+      {
+        "file": "sender.py",
+        "sha256": "6DBDDA925D421D137C2946FE43B15186A2ADC08C8D9FE95D941DC765607CD40B"
+      },
+      {
+        "file": "supply.py",
+        "sha256": "EC247154DA07C2ED6541F3AA5810F7E902F025863FE63E6758188195B87F1E05"
+      },
+      {
+        "file": "tc03.py",
+        "sha256": "9E7CA9543FFE5170FE1C5B0F47DE23BD5F6F92529A44F70318E6A122ACCCD2CB"
+      },
+      {
+        "file": "test_cc_gate.py",
+        "sha256": "399573EA3086F3EA84BCD910FF6BE254D3D31364490ECF005D6053403377AA04"
+      },
+      {
+        "file": "test_closing.py",
+        "sha256": "2E2873B30AB4B96EC3B437F087B3AC18884B1FE6DF52640C5E419B24FC3C1FBF"
+      },
+      {
+        "file": "test_fixes.py",
+        "sha256": "41FF3518DE7D639EE0B5DE1AD6FBE7F40C6B510D1777F7E5B3D788DBCE2690C2"
+      },
+      {
+        "file": "test_measurement.py",
+        "sha256": "2A88A8B33CD921784791595DE3EAA37E76B4D1DD5580F96C28B199D41FE7FA96"
+      },
+      {
+        "file": "test_supply.py",
+        "sha256": "61FF9467079115361137944BD371B6ACE238EE5CFCA1AF6358D864D4CC0E2D41"
+      },
+      {
+        "file": "test_tc03.py",
+        "sha256": "82426FC3B347B2C9A611D62B1321E8249ACA3456BA7762862A0D3E06710DA6D2"
+      },
+      {
+        "file": "transition.py",
+        "sha256": "53758206B15A9D9C10A62026A8F162F21A1CB99C622EC4062F3737CC1A4CC60E"
+      },
+      {
+        "file": "profiles\\00_reference.json",
+        "sha256": "C536ECAB6C0C43F5BB3F68EBCA5B38FF90C117D54EB29F64F360269921A43678"
+      },
+      {
+        "file": "profiles\\01_auto_buffer.json",
+        "sha256": "AF5E7D6F3EE656B20D65D520C784E9FE68C038D6470C5DED48767FC20783A678"
+      },
+      {
+        "file": "profiles\\02_preload.json",
+        "sha256": "2E11980FFE05F5CEBA8DAC601EBF05B8A0289FA45C8AE4A526B521766C729B5D"
+      },
+      {
+        "file": "profiles\\03_batch4.json",
+        "sha256": "685B54292AC5593C4ED3301378073008E8BF35095DEC3150A26CFF9782E2060A"
+      }
+    ]
+  },
+  {
+    "source": "deployment/rk3588/tc03_auto_v1",
+    "archive": "backups/tc03_history_20261124/tc03_auto_v1",
+    "name": "tc03_auto_v1",
+    "files": [
+      {
+        "file": "auto_flow.py",
+        "sha256": "2F2C4B8B6F5DA5D5C0E9053E3A529EDE18C267A5782AD3D4957D517BF3AA4487"
+      },
+      {
+        "file": "auto_plan.py",
+        "sha256": "5D31385F13E57961C7B25006A1CA0E06206B3221CD127E85A4CEB41EB8248FF3"
+      },
+      {
+        "file": "auto_tc.py",
+        "sha256": "4CF08823798EA5F555752FC92BC6281BCC3ED08111745ABC31B524F3E429AD5B"
+      },
+      {
+        "file": "capture.py",
+        "sha256": "56EAA525EAD49CAA3FA106006EB4938354C18BAE54AD4330958C3999E67A1460"
+      },
+      {
+        "file": "cc_gate.py",
+        "sha256": "ACC103CD854D34E9DDDF6B58E4C10320B8F05821F2C58E47A21F2C6F9CFB0C4B"
+      },
+      {
+        "file": "closing.py",
+        "sha256": "4E10988521864490495B367AFB725838D20CD78900FD06952E5147870EF83D3E"
+      },
+      {
+        "file": "common.py",
+        "sha256": "1008C448874B90293453EA44F82EEC1137EB59A0EF3476517EC467A9A909EA6E"
+      },
+      {
+        "file": "config.example.json",
+        "sha256": "5A1618C6A648C9F6CE5BB89E944889FA6A13DEFB8FCF1FCA1F7A018DA708482E"
+      },
+      {
+        "file": "gateway.py",
+        "sha256": "A40411D0A0673CBEF72A4117647F8F8A4EB4B6CBE4B8B1AAF4E895FE4A012ADF"
+      },
+      {
+        "file": "guard.py",
+        "sha256": "D4367BDB836BCDF51E4B49A297EE6A7A614D69CD7685E2501354E493C47D3C0C"
+      },
+      {
+        "file": "inspect_boards.py",
+        "sha256": "168B908B43701C29E1566000B12AB81D316553A6175090B7E281EA650DE82DE1"
+      },
+      {
+        "file": "manage.py",
+        "sha256": "2DCCB0DFE8F74A6CE631341257F622CA6F2B197A603BAB980BD395429A50A10A"
+      },
+      {
+        "file": "measurement.py",
+        "sha256": "C5B4EFF26E53ACE8D172BC6D2043A504AF0F76EC708CD132C7A4BDE81A04F799"
+      },
+      {
+        "file": "monitor.py",
+        "sha256": "02DB43509E774D4DDA79272014BED48826FB81B2C7FAC47DB4E8E3E21EEFADD4"
+      },
+      {
+        "file": "native_smoke.py",
+        "sha256": "AE59CDE186427D64C79712934583BA76F06FED9FE3796DFE8AB630AF892401F7"
+      },
+      {
+        "file": "native.py",
+        "sha256": "B05E93A7F4D2FADC3576A9CAAA213A1F9782AC9B3EDB0B2F45B6DB0A4632CA49"
+      },
+      {
+        "file": "path_lease.py",
+        "sha256": "A2808545277A5F02E6AC7A43197AA5E0EC7E95A51376C2BC872A2C74024D7CBC"
+      },
+      {
+        "file": "README.md",
+        "sha256": "9D57E782FAAA22521A71FDCA7543EF07DF0BCD01BF9C851E7E74D6D827D3E2EA"
+      },
+      {
+        "file": "receiver.py",
+        "sha256": "00296BF6E83B2BF81E5885B7A926FBDEE5DBB6DFF056F9C3CEF211A534D57ED1"
+      },
+      {
+        "file": "report.py",
+        "sha256": "7087C37313737C9AED851B0D09D3AC68A2FE4E259FE9AB4C632ADDB39AD8EA67"
+      },
+      {
+        "file": "run_local.ps1",
+        "sha256": "33F0B016065ADE191EC08DA5B4F9B82CCCF1DCE60399E12B78F4808B979DBD09"
+      },
+      {
+        "file": "run_trial.ps1",
+        "sha256": "0413883C8305B6A39AEAE7BE0CF42D2602C68BB85652D34621D821ACEB000E60"
+      },
+      {
+        "file": "sender.py",
+        "sha256": "6DBDDA925D421D137C2946FE43B15186A2ADC08C8D9FE95D941DC765607CD40B"
+      },
+      {
+        "file": "supply.py",
+        "sha256": "EC247154DA07C2ED6541F3AA5810F7E902F025863FE63E6758188195B87F1E05"
+      },
+      {
+        "file": "tc03.py",
+        "sha256": "7F934F1C7983FD4011FD57FD84430B60BC92045AB47C632D065880A6232AC05F"
+      },
+      {
+        "file": "test_auto.py",
+        "sha256": "61B354E175000A1774A1BDED7724C34C294099209FFF4773CA904E9EC373C940"
+      },
+      {
+        "file": "test_cc_gate.py",
+        "sha256": "399573EA3086F3EA84BCD910FF6BE254D3D31364490ECF005D6053403377AA04"
+      },
+      {
+        "file": "test_closing.py",
+        "sha256": "2E2873B30AB4B96EC3B437F087B3AC18884B1FE6DF52640C5E419B24FC3C1FBF"
+      },
+      {
+        "file": "test_fixes.py",
+        "sha256": "41FF3518DE7D639EE0B5DE1AD6FBE7F40C6B510D1777F7E5B3D788DBCE2690C2"
+      },
+      {
+        "file": "test_measurement.py",
+        "sha256": "2A88A8B33CD921784791595DE3EAA37E76B4D1DD5580F96C28B199D41FE7FA96"
+      },
+      {
+        "file": "test_supply.py",
+        "sha256": "61FF9467079115361137944BD371B6ACE238EE5CFCA1AF6358D864D4CC0E2D41"
+      },
+      {
+        "file": "test_tc03.py",
+        "sha256": "82426FC3B347B2C9A611D62B1321E8249ACA3456BA7762862A0D3E06710DA6D2"
+      },
+      {
+        "file": "transition.py",
+        "sha256": "53758206B15A9D9C10A62026A8F162F21A1CB99C622EC4062F3737CC1A4CC60E"
+      },
+      {
+        "file": "profiles\\00_reference.json",
+        "sha256": "5A1618C6A648C9F6CE5BB89E944889FA6A13DEFB8FCF1FCA1F7A018DA708482E"
+      },
+      {
+        "file": "profiles\\01_auto_buffer.json",
+        "sha256": "47316035A3AB42E24811B991F47563ACCFC277CDCD4AC38CC5A01072D5826006"
+      },
+      {
+        "file": "profiles\\02_preload.json",
+        "sha256": "B7AB7D787D44E8B7DDB734004189C198258E0DCCF0DAFBAA2A8CD89798D18B47"
+      },
+      {
+        "file": "profiles\\03_batch4.json",
+        "sha256": "258660DE41AFCD04D28E2641EACD46F7B82C9F1D4AB9B4B8A152CFD4E4DAA358"
+      }
+    ]
+  }
+]

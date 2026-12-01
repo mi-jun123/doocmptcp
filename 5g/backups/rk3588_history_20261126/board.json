@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "board": "Firefly AIO-3588Q",
+  "ssh_host": "192.168.50.206",
+  "ssh_user": "firefly",
+  "management_interface": "eth0",
+  "remote_root": "/home/firefly/5g-ddqn-lab",
+  "links": {
+    "5g": {"interface": "wwan0", "identity": "Quectel RM520N-CN", "identity_source": "USB/QMI inspection"},
+    "radio": {"interface": "eth1", "frequency_ghz": 1.4, "identity": "Morningcore / 宸芯 6771 (exact variant and firmware unverified)", "identity_source": "user confirmation; RF configuration not read", "peer": "192.168.1.204"}
+  },
+  "radio_gateway_candidate": "192.168.1.1",
+  "public_probe_target": "1.1.1.1",
+  "common_business_peer": "10.0.0.2",
+  "local_business_vip": "10.0.0.4",
+  "peer_management_host": "192.168.50.204",
+  "5g_business_path": "existing wg0 over both wwan0 interfaces and the existing WireGuard hub",
+  "radio_business_path": "symmetric temporary peer-VIP /32 routes via 192.168.1.204 and 192.168.1.206 on eth1",
+  "route_protocol": 186,
+  "route_metric": 35880,
+  "note": "Runtime discovers interface addresses and gateways. Public probe is not the radio peer. No credentials."
+}

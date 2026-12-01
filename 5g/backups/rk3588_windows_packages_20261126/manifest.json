@@ -1,0 +1,71 @@
+{
+  "current": "dist/rk3588_windows_20261126_cloud_report.zip",
+  "archived": [
+    {
+      "file": "rk3588_windows_20261124.zip",
+      "original_path": "dist/rk3588_windows_20261124.zip",
+      "bytes": 183665,
+      "sha256": "e2360f73fc00f65331737ceac877326a3806da19bb22465e416b10c24ef0d36f"
+    },
+    {
+      "file": "rk3588_windows_20261126_switch_duration.zip",
+      "original_path": "dist/rk3588_windows_20261126_switch_duration.zip",
+      "bytes": 286981,
+      "sha256": "ef811f7276d4fe0cd6d23643330e7261e50abd743b7db5bf36b1d273cccf5268"
+    },
+    {
+      "file": "rk3588_windows_20261126_switch_methods.zip",
+      "original_path": "dist/rk3588_windows_20261126_switch_methods.zip",
+      "bytes": 286239,
+      "sha256": "47f4259ae18d76c762b8642b2e2348fa43248a76e43c1d343851e90415a8f3ef"
+    },
+    {
+      "file": "rk3588_windows_20261126_v4.zip",
+      "original_path": "dist/rk3588_windows_20261126_v4.zip",
+      "bytes": 193219,
+      "sha256": "2555273020e25347544394603c9a2301bec8fbae4aea9360fc05567e1113d5a6"
+    },
+    {
+      "file": "rk3588_windows_20261126_v4_reports.zip",
+      "original_path": "dist/rk3588_windows_20261126_v4_reports.zip",
+      "bytes": 194539,
+      "sha256": "069a28aefdcbbabdcf887664385baef35052bc6c5ed3e7702efcca209caa86bc"
+    },
+    {
+      "file": "rk3588_windows_20261126_v4_reports_resume.zip",
+      "original_path": "dist/rk3588_windows_20261126_v4_reports_resume.zip",
+      "bytes": 196968,
+      "sha256": "e259442fce94568dd48481d36d5cee5a0e3ab72c5272c3b8c611e7c87e629e3a"
+    },
+    {
+      "file": "rk3588_windows_20261126_v4_sorted.zip",
+      "original_path": "dist/rk3588_windows_20261126_v4_sorted.zip",
+      "bytes": 193433,
+      "sha256": "126199f45cc8bc6ce46d189dfe3aa4e83c215baf3ff25796d74733015f94b513"
+    },
+    {
+      "file": "rk3588_windows_20261126_switch_20min.zip",
+      "original_path": "dist/rk3588_windows_20261126_switch_20min.zip",
+      "bytes": 287089,
+      "sha256": "00fa8f8dce6c049c3886c4b013e12dbe8c44d1e8ee3d97d449480b035de35b5f"
+    },
+    {
+      "file": "rk3588_windows_20261126_portable_fix.zip",
+      "original_path": "dist/rk3588_windows_20261126_portable_fix.zip",
+      "bytes": 287753,
+      "sha256": "f7a9391c3a07c0f450d9dd38a28372d893c567c18754904146a4c0bf4664620e"
+    },
+    {
+      "file": "rk3588_windows_20261126_ssh_credentials.zip",
+      "original_path": "dist/rk3588_windows_20261126_ssh_credentials.zip",
+      "bytes": 289658,
+      "sha256": "5b740f84d7a9093d3571058a44bfe11d6024e646bdc56f4265139b7b15e38898"
+    },
+    {
+      "file": "rk3588_windows_20261126_panel_setup.zip",
+      "original_path": "dist/rk3588_windows_20261126_panel_setup.zip",
+      "bytes": 290464,
+      "sha256": "d19bb63d03f44e748f48d877f661af40f897979a97ca86a1d9205e57b5fa4de8"
+    }
+  ]
+}

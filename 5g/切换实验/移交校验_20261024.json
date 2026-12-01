@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-24",
+  "scope": "handover documentation checks; no new network test",
+  "documents": {
+    "README.md": "7c6a3566489508b8ed267e3607fa1779b0c93bdbae833d71e3bcf55768f1c5ef",
+    "agent.md": "57dfaa149e2692072e8d38c992e5f92d6bb4e128265c594cdc4198223847a9d4",
+    "切换实验\\README.md": "06d93de8b8fd8a2fb4d721f88f653b5369e249836edfed6b762946af787baa35",
+    "切换实验\\06_V2业务ACK与备用心跳实验.md": "23d292e4fb13f322f9af146e622808e65ba997cc912f4f6d179c3f7274666950",
+    "切换实验\\07_工作移交说明_20261024.md": "0688590f7241f6875502075d8e20044b4febcc13b5684a8efc20988f08522c1f",
+    "experiments\\new_runs\\rk3588\\ack_v2_compare_20261024_04\\RESULTS.md": "4f27c49f54c42c7acce9a1d67d3b496c59acbab66a1cae1e8976d971a39670bd"
+  },
+  "local_links_checked": 57,
+  "broken_links_or_fence_errors": [],
+  "v2_files_match_latest_deployed_manifest": {
+    "analyze.py": true,
+    "capture_v2.py": true,
+    "compare.py": true,
+    "diagnose.py": true,
+    "endpoint.py": true,
+    "protocol.py": true,
+    "remote.py": true,
+    "report.py": true,
+    "test_v2.py": true,
+    "run_local.ps1": true,
+    "README.md": true
+  },
+  "last_run_final_state_verified": false
+}

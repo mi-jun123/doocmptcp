@@ -1,0 +1,2 @@
+# Preserve the byte-level source snapshot and its SHA-256 manifest on checkout.
+* -text
